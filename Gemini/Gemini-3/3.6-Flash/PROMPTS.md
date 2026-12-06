@@ -1,6 +1,6 @@
 # Specialized task prompts — Gemini 3.6 Flash
 
-> **Version:** 2.0.0  
+> **Version:** 2.2.0
 > **Target:** Gemini 3.6 Flash  
 > **Focus:** Practical coding, data quality, multimodal validation, targeted debugging, and efficient technical problem solving  
 > **Validation status:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Use the reported defect and available code to define the observable failure cont
 ## 3. Build an evidence-based video event timeline
 
 Review the available video in chronological order. Segment it into meaningful events and state changes; track the relevant visible entities across cuts and occlusions. Use exact timestamps only when the player or source exposes them. If only frame order or approximate position is available, label that limitation. For each event, separate visible action from interpretation and avoid assigning motives. Identify gaps, obscured intervals, and transitions that cannot be verified. Return a timeline, entity continuity notes, and a concise sequence summary. Do not infer causation merely from temporal order.
+
+
+## 4. Root-cause debugging from temporal and structured evidence
+
+Diagnose the supplied failure using logs, structured data and any temporal media. Build a timestamped sequence, preserve exact error messages and identify where observed state first diverges from expected state. Rank root-cause hypotheses and design a discriminating reproducer. Inspect source and configuration, implement the proven fix, add a regression test and run relevant checks. Separate temporal correlation from causation.
 
 ## Use and limits
 

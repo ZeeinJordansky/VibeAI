@@ -1,6 +1,6 @@
 # Specialized task prompts — Gemini 3.5 Flash
 
-> **Version:** 2.0.0  
+> **Version:** 2.2.0
 > **Target:** Gemini 3.5 Flash  
 > **Focus:** Repeatable workflows, high-volume knowledge work, consistent classification, and efficient tool-assisted transformation  
 > **Validation status:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Classify every supplied record using the category definitions and constraints in
 ## 3. Answer a set of related questions consistently
 
 Answer each question in the supplied set independently but under one consistent interpretation of shared terms, units, and time period. Use the provided context as the source of truth unless the task explicitly asks for external research. Start each item with the direct answer, followed by one concise reason or source location. If the answer is not present or cannot be derived, say that it is not specified; do not fill gaps from memory. Preserve the original numbering and answer every item. Finish by checking for contradictions between answers and inconsistent definitions.
+
+
+## 4. Repeatable data and code transformation pipeline
+
+Design or implement a repeatable transformation for many inputs. Define a schema, validation rules, normalization policy, deterministic output and explicit handling for invalid records. Preserve provenance from each input to its output, make reruns idempotent and reconcile total/accepted/rejected counts. Implement using actual project conventions, add representative edge-case tests, run the pipeline and inspect output quality before scaling.
 
 ## Use and limits
 

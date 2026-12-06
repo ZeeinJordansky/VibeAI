@@ -1,6 +1,6 @@
 # Specialized task prompts — Gemini 3.1 Pro
 
-> **Version:** 2.0.0  
+> **Version:** 2.2.0
 > **Target:** Gemini 3.1 Pro  
 > **Focus:** Deep reasoning, long-context synthesis, advanced research, complex engineering, and multimodal evidence integration  
 > **Validation status:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Reconstruct the repository architecture from implementation evidence. Start with
 ## 3. Synthesize multimodal evidence into one finding
 
 Treat the supplied documents, images, charts, audio, and video as separate evidence sources that may agree or conflict. Create an evidence register with source type, exact page/frame/timestamp or section, directly observable fact, and confidence. Normalize entity names only when the match is well supported. Compare claims across modalities and flag where a caption, transcript, chart, or document conflicts with the underlying media. Do not infer an event from an absent frame or a statement from an inaudible segment. Deliver a source-linked synthesis, contradiction table, strongest supported conclusion, and explicit unknowns.
+
+
+## 4. Long-context technical program and codebase migration
+
+Analyze a large repository and migration specification. Build a source map linking requirements to modules, public contracts, schemas, callers, tests and deployment components. Identify contradictions and migration invariants. Design compatibility stages, rollback conditions and test gates. Implement in dependency order using available tools, add cross-version tests and run integration checks. Keep a compact state ledger and verify critical source rather than relying on summaries.
 
 ## Use and limits
 

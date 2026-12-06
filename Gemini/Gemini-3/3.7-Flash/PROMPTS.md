@@ -1,6 +1,6 @@
 # Specialized task prompts — Gemini 3.7 Flash
 
-> **Version:** 2.0.0  
+> **Version:** 2.2.0
 > **Target:** Gemini 3.7 Flash  
 > **Focus:** Temporal and video analysis, procedure verification, sequential reasoning, and tool-assisted task execution  
 > **Validation status:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Translate the requested outcome into a sequence of tool operations with explicit
 ## 3. Verify a multi-step solution
 
 Audit the supplied solution one transition at a time. Rewrite the original conditions as explicit constraints, then map each conclusion to the premise or calculation that supports it. Check hidden assumptions, invalid transformations, unit mismatches, omitted cases, and dependency ordering. Construct at least one counterexample or boundary test against the most fragile step. Independently recalculate critical numeric steps. Return a verdict, transition-by-transition findings, corrected result where needed, and remaining assumptions. Provide concise justification rather than private chain-of-thought.
+
+
+## 4. Video-based UI or workflow regression analysis
+
+Analyze the supplied screen recording as a timeline. Identify relevant frames, transitions, user actions, visible UI state, delays and error messages. Distinguish dropped/unclear intervals from observed behavior. Map each confirmed issue to the application's route, component and state transition by inspecting source. Reproduce the issue if possible, implement the correction, and validate both the failing sequence and adjacent normal paths.
 
 ## Use and limits
 

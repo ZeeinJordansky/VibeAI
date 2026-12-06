@@ -1,6 +1,6 @@
 # Specialized task prompts — Gemini 4 Carbon
 
-> **Version:** 2.0.0  
+> **Version:** 2.2.0
 > **Target:** Gemini 4 Carbon  
 > **Focus:** Long-running autonomous delivery, multi-stage execution, reliable tool orchestration, state continuity, and failure recovery  
 > **Validation status:** Editorially reviewed; not benchmark-tested.
@@ -23,6 +23,11 @@ Prepare and, only where authorized, execute the requested external operation. Fi
 
 Review the project conversation and repository artifacts and create a decision log suitable for handing the work to another agent. Capture objective, hard constraints, explicitly approved decisions, rationale, affected components, current state, verified milestones, external identifiers, test results, unresolved questions, and next actions. Mark proposals separately from accepted decisions. Preserve superseded decisions and the evidence that replaced them. For every claimed completed action, include a verifiable artifact or result. Remove duplication, but do not erase unresolved conflicts or invent owner, deadline, or user approval.
 
+
+
+## 4. Long-running autonomous task with controlled recovery
+
+Deliver a multi-stage task with explicit milestones and state management. Establish scope, dependencies, invariants, owners and acceptance tests. Maintain a durable ledger of accepted decisions, changed files, tool actions, checks, blockers and next action. Use idempotent operations, validate before retry and record rollback points. After interruptions, re-read current state before continuing. Finish by reconciling all planned versus completed actions and verifying the integrated result.
 
 ## Additional focused playbook
 

@@ -1,6 +1,6 @@
 # Specialized task prompts — Gemini 3 Flash
 
-> **Version:** 2.0.0  
+> **Version:** 2.2.0
 > **Target:** Gemini 3 Flash  
 > **Focus:** Fast multimodal triage, structured extraction, classification, concise answers, and small scoped implementation  
 > **Validation status:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Review the files actually attached or accessible in this conversation. Build a t
 ## 3. Implement a bounded code correction
 
 Inspect the relevant code and project guidance before changing anything. Identify the smallest code path responsible for the requested behavior, the existing contract, and nearby tests. Make a complete, focused correction consistent with the repository's conventions. Preserve unrelated behavior and avoid broad refactoring. Add or update a test for the primary scenario and one meaningful boundary or error case. Run the narrowest relevant checks available; if execution is unavailable, provide the test and state that it was not run. Review the final change for unrelated edits, invented APIs, missing imports, and unfinished paths. Report exact files and verification status.
+
+
+## 4. Fast multimodal defect triage
+
+Triage the supplied screenshots, text, logs or short recording into actionable defects. Preserve exact visible strings, timestamps, screen states and uncertain readings. Group findings by confidence and impact. For a small code change, inspect the relevant source and nearest tests, implement one bounded fix, add a focused regression and reconcile every reported issue against the source. Do not guess missing visual details or claim repository edits without tools.
 
 ## Use and limits
 

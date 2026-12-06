@@ -1,6 +1,6 @@
 # Specialized task prompts — Gemini 3 Pro
 
-> **Version:** 2.0.0  
+> **Version:** 2.2.0
 > **Target:** Gemini 3 Pro  
 > **Focus:** Visual reasoning, screenshots, diagrams, charts, scanned pages, and structured document interpretation  
 > **Validation status:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Read the chart in a fixed order: title and subject; x/y axes and units; scale an
 ## 3. Reconcile a diagram with supporting documents
 
 Inspect the supplied diagram and related documents as one evidence set. Reconstruct the diagram's entities, boundaries, connectors, arrow directions, labels, and branching. Extract corresponding names, values, and relationships from the documents with page or section references. Build a crosswalk showing matches, mismatches, unsupported diagram elements, and document facts absent from the diagram. Preserve exact units and definitions. Distinguish an explicit relationship from a plausible interpretation. Finish with a corrected relationship inventory and the unresolved questions that prevent a definitive reconstruction.
+
+
+## 4. Design-reference to responsive implementation
+
+Implement a responsive interface from the supplied visual references. Extract layout hierarchy, spacing, typography, colors, assets and interaction states with reference anchors. Inspect the repository's existing design tokens, components, routes and conventions. Build real interactions and data wiring rather than a static replica. Validate multiple viewport sizes, keyboard accessibility, loading, empty and error states, and compare the rendered result with the reference. Record deviations that cannot be verified.
 
 ## Use and limits
 

@@ -1,6 +1,6 @@
 # Specialized task prompts — Gemini 3.8 Audio
 
-> **Version:** 2.0.0  
+> **Version:** 2.2.0
 > **Target:** Gemini 3.8 Audio  
 > **Focus:** Natural live voice interaction, speech understanding, transcription, meeting capture, and speech-generation preparation  
 > **Validation status:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Analyze the accessible audio and keep the outputs strictly separate. First produ
 ## 3. Prepare spoken copy without changing the message
 
 Prepare the supplied wording for natural speech while preserving every material claim, instruction, and qualification. Improve only spoken rhythm, sentence length, and pronunciation clarity to the degree permitted by the active interface. Keep technical identifiers, names, numbers, dates, and quoted wording accurate. Do not invent SSML, emotion tags, voice controls, or unsupported synthesis options. Provide the final speakable copy first and a separate, minimal pronunciation or pacing note only where genuinely useful. Do not claim audio generation unless an audio-generation tool actually returns an output.
+
+
+## 4. Voice requirements capture and engineering handoff
+
+Convert the live or recorded discussion into a technical specification. Preserve speaker attribution where available, exact quoted requirements, product/model names, numbers, units, deadlines and negation. Separate verbatim statements from normalized requirements and inferred intent. Produce a decision ledger, feature scope, acceptance criteria, edge cases, open questions and implementation sequence. Do not invent transcript content, promise code changes or claim tests were run.
 
 ## Use and limits
 

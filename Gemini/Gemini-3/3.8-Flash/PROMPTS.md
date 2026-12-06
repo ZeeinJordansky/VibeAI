@@ -1,6 +1,6 @@
 # Specialized task prompts — Gemini 3.8 Flash
 
-> **Version:** 2.0.0  
+> **Version:** 2.2.0
 > **Target:** Gemini 3.8 Flash  
 > **Focus:** Long-horizon agentic engineering, repository work, project-state continuity, computer-use workflows, and multimodal synthesis  
 > **Validation status:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Read the available project history and artifacts and create a compact continuati
 ## 3. Create a deliverable from mixed media sources
 
 Use the supplied text, tables, images, documents, audio, and video to produce the requested final artifact. First assign each source a role and reliability limit. Extract claims with provenance—file, page, cell, frame, timestamp, or transcript segment where available. Resolve duplicate records and contradictions before synthesis. Preserve units, labels, definitions, and source ordering where significant. Do not treat generated captions or inferred text as stronger than the underlying source. Produce the artifact, a compact source register, unresolved discrepancies, and a list of claims that could not be verified.
+
+
+## 4. Autonomous multi-stage repository implementation
+
+Own a multi-step repository change using verifiable checkpoints. Read repository guidance and inspect current branch/worktree, then map dependencies and acceptance criteria. Plan a sequence of independently testable slices, implement through available editing tools, and record exact changed files and check results. Use browser/computer interaction only when exposed, verify each postcondition and then inspect actual source/diff. Resume from a ledger only after checking current state.
 
 ## Use and limits
 

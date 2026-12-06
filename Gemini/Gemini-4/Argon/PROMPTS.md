@@ -1,6 +1,6 @@
 # Specialized task prompts — Gemini 4 Argon
 
-> **Version:** 2.0.0  
+> **Version:** 2.2.0
 > **Target:** Gemini 4 Argon  
 > **Focus:** Principal-level engineering, high-consequence research, release assurance, enterprise systems, and defensive security  
 > **Validation status:** Editorially reviewed; not benchmark-tested.
@@ -23,6 +23,11 @@ Investigate the question by testing the strongest competing explanations. Define
 
 Treat all accessible PDFs, spreadsheets, images, contracts, logs, and appendices as one evidence package. Build a document register with version/date and provenance. Extract material assertions and numeric fields with exact page, section, sheet, or cell references. Normalize units only transparently, recalculate totals, and compare the same entity and period across sources. Detect contradictions, omissions, duplicate evidence, superseded versions, and unsupported assertions. Do not regard copies of one source as independent corroboration. Deliver an evidence ledger, discrepancy register ranked by consequence, arithmetic checks, and unresolved evidence gaps.
 
+
+
+## 4. Release-blocking architecture and security audit
+
+Perform a principal-level release audit of the actual repository. Map critical user flows, trust boundaries, identity/authorization, data ownership, concurrency, retries, migration/rollback, resource exhaustion and operational recovery. For each finding provide evidence, reachability, impact, severity, remediation and an acceptance test. Fix confirmed defects when requested and tools permit. Run risk-weighted tests and distinguish confirmed blockers from hypotheses or static concerns.
 
 ## Additional focused playbook
 
