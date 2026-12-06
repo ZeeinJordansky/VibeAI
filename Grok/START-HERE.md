@@ -32,3 +32,13 @@ For grok.com or API integrations, use the system/instructions field provided by 
 - If an implementation request cannot be executed because repository or shell tools are unavailable, the model must provide an honest handoff instead of claiming files were changed.
 
 See [MODELS.md](MODELS.md) and [QUALITY.md](QUALITY.md) for the catalog and review criteria.
+
+
+## Documentation maintenance
+
+- [Platform maintenance policy](./MAINTENANCE.md)
+- [Central model registry](../docs/MODEL-REGISTRY.json)
+- [Repository maintenance policy](../docs/MAINTENANCE.md)
+- [Instruction authoring standard](../docs/INSTRUCTION-STANDARD.md)
+
+Model identities, lifecycle and provider documentation are reviewed every 30 days. Run `python scripts/validate_catalog.py` before catalog changes.

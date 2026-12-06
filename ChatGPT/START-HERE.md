@@ -57,3 +57,13 @@ ChatGPT/
 Use SYSTEM.md in a supported persistent instruction field or project-instruction surface. Use one relevant PROMPTS.md scenario for an individual task. A raw URL is a pointer, not an instruction installation mechanism; if URL reading is unsupported, copy the file contents into the supported field or conversation.
 
 An instruction cannot grant tools, permissions, repository access, memory, or a particular model entitlement. For coding tasks, use a model/surface with the necessary repository and execution tools; the instruction directs the model to implement and verify rather than merely advise when such tools are available.
+
+
+## Documentation maintenance
+
+- [Platform maintenance policy](./MAINTENANCE.md)
+- [Central model registry](../docs/MODEL-REGISTRY.json)
+- [Repository maintenance policy](../docs/MAINTENANCE.md)
+- [Instruction authoring standard](../docs/INSTRUCTION-STANDARD.md)
+
+Model identities, lifecycle and provider documentation are reviewed every 30 days. Run `python scripts/validate_catalog.py` before catalog changes.

@@ -8,3 +8,11 @@
 - Added explicit repository-aware implementation, testing, failure-recovery, and diff-review requirements.
 - Kept restricted, early-access, and provider-dependent model availability distinct.
 - Marked the collection editorially reviewed and not benchmark-tested.
+
+
+## 2.2.0 — 2026-12-06
+
+- Updated all model system instructions with additional target-specific execution, evidence, tool-boundary and lifecycle checks.
+- Expanded each model task prompt library with a dedicated workflow.
+- Added platform maintenance guidance and linked the central model registry.
+- Structural validation is automated; no new model-run benchmark claim is made.

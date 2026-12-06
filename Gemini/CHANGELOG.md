@@ -28,3 +28,11 @@
 
 - Published the initial Gemini model-specific instruction collection.
 - Added model catalogs, direct raw links, and quality guidance.
+
+
+## 2.2.0 — 2026-12-06
+
+- Updated all model system instructions with additional target-specific execution, evidence, tool-boundary and lifecycle checks.
+- Expanded each model task prompt library with a dedicated workflow.
+- Added platform maintenance guidance and linked the central model registry.
+- Structural validation is automated; no new model-run benchmark claim is made.

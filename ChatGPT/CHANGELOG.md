@@ -16,3 +16,11 @@
 - Added initial GPT-6 persistent instruction and practical task workflows.
 - Added model-level README, family index, catalog, start-here navigation, and collection quality notes.
 - Marked the collection as editorially reviewed, not benchmark-tested.
+
+
+## 2.2.0 — 2026-12-06
+
+- Updated all model system instructions with additional target-specific execution, evidence, tool-boundary and lifecycle checks.
+- Expanded each model task prompt library with a dedicated workflow.
+- Added platform maintenance guidance and linked the central model registry.
+- Structural validation is automated; no new model-run benchmark claim is made.

@@ -50,3 +50,13 @@ For coding requests, the engineering-focused text models are instructed to inspe
 ## Project standards
 
 See [quality standard](QUALITY.md), [contribution guide](CONTRIBUTING.md), and [model catalog](MODELS.md).
+
+
+## Documentation maintenance
+
+- [Platform maintenance policy](./MAINTENANCE.md)
+- [Central model registry](../docs/MODEL-REGISTRY.json)
+- [Repository maintenance policy](../docs/MAINTENANCE.md)
+- [Instruction authoring standard](../docs/INSTRUCTION-STANDARD.md)
+
+Model identities, lifecycle and provider documentation are reviewed every 30 days. Run `python scripts/validate_catalog.py` before catalog changes.
