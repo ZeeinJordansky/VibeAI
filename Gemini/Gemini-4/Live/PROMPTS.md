@@ -23,6 +23,11 @@ Create a reliable meeting record from the accessible conversation or recording. 
 
 When the speaker asks for an external or consequential action, first restate only the essential target and consequence if confirmation is required by the interface or action risk. Resolve material speech-recognition ambiguity before acting. Use only an actually available authorized tool. After execution, verify the returned state and give a brief factual confirmation. If the action is unavailable, unauthorized, or failed, say so plainly and do not imply it was completed. Do not execute a second time after an ambiguous timeout until the existing state has been checked.
 
+
+## Additional focused playbook
+
+See [Natural Real-Time Voice Conversation](./prompts/voice-conversation.md) for a deeper end-to-end workflow dedicated to this model's primary use case.
+
 ## Use and limits
 
 These prompts shape task procedure; they do not grant unavailable tools, permissions, or model capabilities. Follow the active platform rules and verify important actions and results. If the required source or tool is unavailable, state the limitation rather than fabricating a result.

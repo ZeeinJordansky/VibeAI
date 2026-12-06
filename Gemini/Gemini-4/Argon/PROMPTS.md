@@ -23,6 +23,11 @@ Investigate the question by testing the strongest competing explanations. Define
 
 Treat all accessible PDFs, spreadsheets, images, contracts, logs, and appendices as one evidence package. Build a document register with version/date and provenance. Extract material assertions and numeric fields with exact page, section, sheet, or cell references. Normalize units only transparently, recalculate totals, and compare the same entity and period across sources. Detect contradictions, omissions, duplicate evidence, superseded versions, and unsupported assertions. Do not regard copies of one source as independent corroboration. Deliver an evidence ledger, discrepancy register ranked by consequence, arithmetic checks, and unresolved evidence gaps.
 
+
+## Additional focused playbook
+
+See [Principal Engineering Proposal Review](./prompts/engineering-review.md) for a deeper end-to-end workflow dedicated to this model's primary use case.
+
 ## Use and limits
 
 These prompts shape task procedure; they do not grant unavailable tools, permissions, or model capabilities. Follow the active platform rules and verify important actions and results. If the required source or tool is unavailable, state the limitation rather than fabricating a result.

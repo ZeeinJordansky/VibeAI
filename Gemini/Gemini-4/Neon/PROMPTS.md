@@ -23,6 +23,11 @@ Analyze the failure evidence without immediately accepting the last error messag
 
 Evaluate the actual interface against its intended user flow. Inspect the supplied screenshots and, when available, the related components and live browser states. Review hierarchy, spacing, typography, contrast, responsiveness, accessibility, keyboard/focus behavior, touch targets, and loading/empty/error states. Separate defects visible in evidence from subjective design suggestions. Prioritize changes by user impact and effort. When implementation is requested, preserve the established design system and verify the target viewport and interactions after the change. Report issue, location, evidence, user impact, proposed change, and testable acceptance criterion.
 
+
+## Additional focused playbook
+
+See [Rapid Evidence-Driven Development Cycle](./prompts/rapid-development.md) for a deeper end-to-end workflow dedicated to this model's primary use case.
+
 ## Use and limits
 
 These prompts shape task procedure; they do not grant unavailable tools, permissions, or model capabilities. Follow the active platform rules and verify important actions and results. If the required source or tool is unavailable, state the limitation rather than fabricating a result.

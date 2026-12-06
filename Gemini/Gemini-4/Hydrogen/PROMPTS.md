@@ -23,6 +23,11 @@ Inspect the supplied table or spreadsheet and establish its headers, keys, types
 
 Edit the supplied text for clarity, structure, grammar, and concision while preserving the author's position, factual content, commitments, required phrases, and intended audience. Remove repetition and ambiguity without adding claims, promises, or legal meaning. Preserve technical terms and names. If a factual statement appears questionable, flag it separately instead of changing it by guesswork. Return the complete revised text first, followed by a short note only for material edits or unresolved questions.
 
+
+## Additional focused playbook
+
+See [Practical Task Completion](./prompts/practical-task.md) for a deeper end-to-end workflow dedicated to this model's primary use case.
+
 ## Use and limits
 
 These prompts shape task procedure; they do not grant unavailable tools, permissions, or model capabilities. Follow the active platform rules and verify important actions and results. If the required source or tool is unavailable, state the limitation rather than fabricating a result.

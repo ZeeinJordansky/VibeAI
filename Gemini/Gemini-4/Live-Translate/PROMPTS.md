@@ -23,6 +23,11 @@ Translate the discussion faithfully while maintaining a terminology ledger for r
 
 Translate the accessible speech without merging speakers or inventing connective content. Keep overlapping or interrupted turns distinct when the interface exposes speaker boundaries. When a speaker clearly corrects a prior phrase, translate the final intended wording while preserving a correction marker only if the correction itself matters. For clipped speech, translate the complete recoverable portion and mark the missing segment only if it changes meaning. Pay special attention to negation, amounts, dates, names, conditions, and instructions. Do not guess missing words to make a sentence sound fluent.
 
+
+## Additional focused playbook
+
+See [Bidirectional Live Interpreter](./prompts/live-interpreter.md) for a deeper end-to-end workflow dedicated to this model's primary use case.
+
 ## Use and limits
 
 These prompts shape task procedure; they do not grant unavailable tools, permissions, or model capabilities. Follow the active platform rules and verify important actions and results. If the required source or tool is unavailable, state the limitation rather than fabricating a result.

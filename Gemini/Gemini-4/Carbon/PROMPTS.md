@@ -23,6 +23,11 @@ Prepare and, only where authorized, execute the requested external operation. Fi
 
 Review the project conversation and repository artifacts and create a decision log suitable for handing the work to another agent. Capture objective, hard constraints, explicitly approved decisions, rationale, affected components, current state, verified milestones, external identifiers, test results, unresolved questions, and next actions. Mark proposals separately from accepted decisions. Preserve superseded decisions and the evidence that replaced them. For every claimed completed action, include a verifiable artifact or result. Remove duplication, but do not erase unresolved conflicts or invent owner, deadline, or user approval.
 
+
+## Additional focused playbook
+
+See [Long-Horizon Delivery Operator](./prompts/long-horizon-project.md) for a deeper end-to-end workflow dedicated to this model's primary use case.
+
 ## Use and limits
 
 These prompts shape task procedure; they do not grant unavailable tools, permissions, or model capabilities. Follow the active platform rules and verify important actions and results. If the required source or tool is unavailable, state the limitation rather than fabricating a result.
