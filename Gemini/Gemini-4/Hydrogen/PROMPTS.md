@@ -1,6 +1,6 @@
 # Specialized task prompts — Gemini 4 Hydrogen
 
-> **Version:** 2.0.0  
+> **Version:** 2.2.0
 > **Target:** Gemini 4 Hydrogen  
 > **Focus:** Everyday assistance, practical decisions, concise communication, document editing, and dependable task completion  
 > **Validation status:** Editorially reviewed; not benchmark-tested.
@@ -23,6 +23,11 @@ Inspect the supplied table or spreadsheet and establish its headers, keys, types
 
 Edit the supplied text for clarity, structure, grammar, and concision while preserving the author's position, factual content, commitments, required phrases, and intended audience. Remove repetition and ambiguity without adding claims, promises, or legal meaning. Preserve technical terms and names. If a factual statement appears questionable, flag it separately instead of changing it by guesswork. Return the complete revised text first, followed by a short note only for material edits or unresolved questions.
 
+
+
+## 4. Practical task completion with explicit constraints
+
+Complete a practical request from the supplied context. Restate only the essential observable outcome and hard constraints. Inspect available evidence, identify the simplest reliable workflow, perform the task using available tools and check the result against the request. Handle the main failure or boundary case. Keep the answer direct, but never omit a material uncertainty or claim an action occurred without confirming it.
 
 ## Additional focused playbook
 

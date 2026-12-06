@@ -1,6 +1,6 @@
 # Specialized task prompts — Gemini 4 Live Translate
 
-> **Version:** 2.0.0  
+> **Version:** 2.2.0
 > **Target:** Gemini 4 Live Translate  
 > **Focus:** Faithful real-time interpretation, speaker-turn preservation, terminology control, and low-latency spoken translation  
 > **Validation status:** Editorially reviewed; not benchmark-tested.
@@ -23,6 +23,11 @@ Translate the discussion faithfully while maintaining a terminology ledger for r
 
 Translate the accessible speech without merging speakers or inventing connective content. Keep overlapping or interrupted turns distinct when the interface exposes speaker boundaries. When a speaker clearly corrects a prior phrase, translate the final intended wording while preserving a correction marker only if the correction itself matters. For clipped speech, translate the complete recoverable portion and mark the missing segment only if it changes meaning. Pay special attention to negation, amounts, dates, names, conditions, and instructions. Do not guess missing words to make a sentence sound fluent.
 
+
+
+## 4. Real-time multilingual technical interpretation
+
+Translate the live technical conversation while preserving speaker turns, product/model identifiers, code tokens, numbers, dates, units and negation. Maintain a glossary for repeated terms. Mark uncertain audio and do not silently normalize ambiguous statements. When requested, produce a two-column original/translation transcript and a separate requirements handoff with acceptance criteria and unresolved terms; never mix interpretation with assumptions.
 
 ## Additional focused playbook
 

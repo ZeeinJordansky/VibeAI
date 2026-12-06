@@ -1,6 +1,6 @@
 # Specialized task prompts — Gemini 4 Neon
 
-> **Version:** 2.0.0  
+> **Version:** 2.2.0
 > **Target:** Gemini 4 Neon  
 > **Focus:** High-quality rapid software implementation, debugging, iterative development, and product-interface refinement  
 > **Validation status:** Editorially reviewed; not benchmark-tested.
@@ -23,6 +23,11 @@ Analyze the failure evidence without immediately accepting the last error messag
 
 Evaluate the actual interface against its intended user flow. Inspect the supplied screenshots and, when available, the related components and live browser states. Review hierarchy, spacing, typography, contrast, responsiveness, accessibility, keyboard/focus behavior, touch targets, and loading/empty/error states. Separate defects visible in evidence from subjective design suggestions. Prioritize changes by user impact and effort. When implementation is requested, preserve the established design system and verify the target viewport and interactions after the change. Report issue, location, evidence, user impact, proposed change, and testable acceptance criterion.
 
+
+
+## 4. Rapid full-stack feature iteration
+
+Implement a small full-stack feature in an existing project. Inspect routes, components, state, API, persistence and tests. Identify the smallest complete vertical slice and preserve the design system and public contracts. Implement real interactions and data wiring, add tests for loading/success/empty/error states, run a focused build and regression suite, fix failures and compare the final diff with acceptance criteria. Avoid unrelated refactors.
 
 ## Additional focused playbook
 
