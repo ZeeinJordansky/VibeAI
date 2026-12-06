@@ -1,9 +1,14 @@
 # Gemini collection changelog
 
+## 2.0.0 — 2026-12-06
+
+- Rewrote all 14 model-specific SYSTEM.md files with distinct workflows, target-specific operating methods, evidence rules, tool/action discipline, failure handling, and acceptance gates.
+- Rebuilt all 14 PROMPTS.md libraries with 42 independent task workflows and no mandatory fill-in placeholders.
+- Updated all 14 model readmes, generation indexes, model catalog, and start-here navigation.
+- Linked Gemini quality guidance to the repository-wide quality standard.
+- Separated editorial review from empirical testing; no benchmark gain is claimed.
+
 ## 1.0.0 — 2026-12-06
 
-- Reworked model system instructions into self-contained persistent instructions.
-- Removed user-filled variables from system instructions.
-- Added direct raw GitHub links and setup guidance.
-- Added quality, compatibility, validation, and testing standards.
-- Clarified that URL fetching depends on the Gemini interface and cannot be forced by a repository link.
+- Published the initial Gemini model-specific instruction collection.
+- Added model catalogs, direct raw links, and quality guidance.
