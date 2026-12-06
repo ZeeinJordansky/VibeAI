@@ -34,6 +34,10 @@ Prompts for each AI are maintained separately. A platform's directory may contai
 - **Templates** — reusable prompts with clearly marked variables.
 - **Examples** — practical input and expected-output examples, where useful.
 
+### Available collections
+
+- [Google Gemini](Gemini/README.md) — model-specific instructions, including the Gemini 4 family.
+
 New platform collections are added as they are prepared.
 
 ## Repository organization
@@ -45,12 +49,17 @@ VibeAI/
 ├── README.md
 ├── LICENSE
 ├── CONTRIBUTING.md
+├── Gemini/
+│   ├── README.md
+│   ├── MODELS.md
+│   └── Gemini-4/
+│       ├── Argon/
+│       ├── Carbon/
+│       ├── Neon/
+│       ├── Hydrogen/
+│       ├── Live/
+│       └── Live-Translate/
 └── <platform>/
-    ├── README.md
-    ├── system/
-    ├── prompts/
-    ├── workflows/
-    └── templates/
 ```
 
 Each platform directory documents its own contents, compatibility notes, and usage guidance. The exact structure can evolve as the collection grows.
