@@ -1,6 +1,6 @@
 # Nemotron 3.5 Bolt 74B-A9B — Task prompt library
 
-> **Version:** 1.0.0  
+> **Version:** 2.2.0
 > **Target:** Nemotron 3.5 Bolt 74B-A9B  
 > **Status:** Editorially reviewed; not benchmark-tested
 
@@ -17,4 +17,9 @@ Inspect project instructions, relevant source, callers, and tests. Make a comple
 ## 3. Review local agent safety
 
 Inspect how the local agent reads and writes files, executes commands, accesses secrets, and handles untrusted repository content. Identify permission escalation and data-exposure paths. Propose and implement least-privilege boundaries, confirmation gates for destructive actions, and tests for denied operations.
+
+
+## 4. Hardware-aware local coding assistant
+
+Set up or improve a local coding assistant on the target machine. Inspect hardware and operating system, available RAM/VRAM, runtime, quantization options, context needs and tool adapter. Verify each supported option against the installed runtime version. Implement a read-only repository workflow first, then a confirmed bounded edit/test workflow with least-privilege file access. Measure resource use and test denied operations. Do not invent compatibility or assume a hosted tool feature exists locally.
 

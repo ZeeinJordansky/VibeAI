@@ -1,6 +1,6 @@
 # Grok 4.6 — Task prompt library
 
-> **Version:** 1.0.0  
+> **Version:** 2.2.0
 > **Target:** Grok 4.6  
 > **Status:** Editorially reviewed; not benchmark-tested
 
@@ -17,4 +17,9 @@ Evaluate both designs against correctness, operational complexity, security, per
 ## 3. Review API integration reliability
 
 Trace request construction, authentication, rate limiting, retries, timeouts, response validation, and error mapping. Identify the real failure boundary and whether retries are safe and idempotent. Fix confirmed defects and add contract tests that cover malformed responses and transient failures.
+
+
+## 4. Typed API contract migration
+
+Migrate a typed API client or service boundary. Inspect current contracts, serializers, validation, error semantics and callers. Verify the destination API specification and dependency version from primary sources. Preserve nullability, pagination, retries, rate limits and backward compatibility. Implement the whole path, update fixtures and contract tests, run the focused suite and inspect generated or handwritten diffs. Report verified compatibility and any behavior that remains endpoint-dependent.
 

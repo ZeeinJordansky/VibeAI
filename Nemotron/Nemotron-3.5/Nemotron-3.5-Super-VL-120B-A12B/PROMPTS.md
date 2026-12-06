@@ -1,6 +1,6 @@
 # Nemotron 3.5 Super VL 120B-A12B — Task prompt library
 
-> **Version:** 1.0.0  
+> **Version:** 2.2.0
 > **Target:** Nemotron 3.5 Super VL 120B-A12B  
 > **Status:** Editorially reviewed; not benchmark-tested
 
@@ -17,4 +17,9 @@ Inspect the actual tool definitions, permissions, response formats, and failure 
 ## 3. Visual debugging with source verification
 
 Correlate the provided visual evidence with the application source. Identify the first incorrect state transition, not just the visible symptom. Implement a focused fix and add a regression test that covers the originating interaction. Verify the final screen states against the supplied requirements.
+
+
+## 4. Visual UI implementation from supplied references
+
+Build the supplied interface from screenshots or design references. Extract layout, spacing, typography, color tokens, icons, imagery and states with reference anchors. Inspect the existing component system, routes, assets and responsive breakpoints before editing. Implement real interactions and data wiring rather than a static mock. Validate desktop/mobile layouts, keyboard and screen-reader semantics, loading/empty/error states, and compare the rendered result against references. State which visual checks were performed.
 

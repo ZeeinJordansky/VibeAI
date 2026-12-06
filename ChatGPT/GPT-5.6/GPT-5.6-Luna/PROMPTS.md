@@ -1,6 +1,6 @@
 # Task Prompt Library — GPT-5.6 Luna
 
-> **Version:** 2.1.0  
+> **Version:** 2.2.0
 > **Target:** GPT-5.6 Luna  
 > **Primary focus:** Fast, economical responses for focused and repetitive tasks.  
 > **Validation:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Extract only facts explicitly present in the accessible source. Preserve identif
 ## 3. Categorize repetitive items consistently
 
 Define categories and tie-break rules from the user's criteria before processing. Apply them uniformly, preserve input identifiers and order, and mark uncertain items for review instead of forcing a guess. Reconcile category totals against input count and list malformed records separately.
+
+
+## 4. Fast, bounded implementation with exact verification
+
+Take a clearly bounded coding task. Inspect project guidance, the exact implementation and its closest callers. Define the expected behavior and a focused regression check. Make the smallest complete edit, update the required tests and run the narrowest relevant check. Stop if investigation reveals a contract, data migration, security or concurrency risk that needs deeper review. Report exact changed paths and commands actually run.
 
 ## Application notes
 

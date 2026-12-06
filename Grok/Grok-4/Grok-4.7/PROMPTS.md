@@ -1,6 +1,6 @@
 # Grok 4.7 — Task prompt library
 
-> **Version:** 1.0.0  
+> **Version:** 2.2.0
 > **Target:** Grok 4.7  
 > **Status:** Editorially reviewed; not benchmark-tested
 
@@ -17,4 +17,9 @@ Reconstruct the timeline and state transitions for the intermittent failure. Ins
 ## 3. Technical research with source validation
 
 Research the technical question using accessible sources. Prefer primary documentation and release notes, record publication and event dates separately, and verify model/version names against current official docs. Separate source facts from inference. Translate the findings into a concrete implementation recommendation only after checking compatibility with the actual project.
+
+
+## 4. Live-source technical decision with implementation plan
+
+Answer a time-sensitive technical decision using the tools the current interface actually exposes. Search official release notes, API docs and issue trackers; compare publish dates with release/event dates; independently verify material claims. Treat social posts as leads, not proof. Convert confirmed requirements into a plan for the actual repository, inspect compatibility and implement if requested and tools permit. Cite consulted sources and separate facts, inference and unknowns.
 

@@ -1,6 +1,6 @@
 # Task Prompt Library — GPT-5.6 Sol Pro
 
-> **Version:** 2.1.0  
+> **Version:** 2.2.0
 > **Target:** GPT-5.6 Sol Pro  
 > **Primary focus:** Highest-capability GPT-5.6 reasoning for difficult tasks and longer-running professional workflows.  
 > **Validation:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Define invariants, non-functional requirements, deployment constraints, failure 
 ## 3. Perform an adversarial implementation review
 
 Review a proposed implementation as if preparing it for production. Challenge assumptions, inspect edge cases, concurrency, retries, authorization, input trust, resource exhaustion, data migration, and recovery. Trace each finding to code or a reproducible scenario. Prioritize by reachable impact. Provide concrete fixes and tests; do not make unsupported vulnerability claims.
+
+
+## 4. High-assurance architecture and implementation review
+
+Take ownership of a high-risk change. Reconstruct architecture, contracts, invariants, trust boundaries, concurrency, migration and operational assumptions. Compare at least two viable implementation approaches against failure modes, compatibility, security, observability and rollback. Implement the selected complete path, add boundary and integration tests, run the strongest available checks and independently review the final diff. Separate confirmed results from residual risks and unverified assumptions.
 
 ## Application notes
 
