@@ -1,6 +1,6 @@
 # Task Prompt Library — GPT-6 Astra
 
-> **Version:** 2.1.0  
+> **Version:** 2.2.0
 > **Target:** GPT-6 Astra  
 > **Primary focus:** Highest-capability coding, research, analysis, computer use, and complex professional problem-solving.  
 > **Validation:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Investigate the failure as a system problem. Reconstruct its timeline and execut
 ## 3. Architect a production-grade solution
 
 Translate requirements and constraints into non-functional targets and explicit invariants. Map domain boundaries, data ownership, consistency, authorization, trust boundaries, concurrency, scaling limits, failure domains, operations, and migration paths. Compare realistic alternatives using reliability, complexity, cost, performance, security, reversibility, and team-operability criteria. Select a coherent architecture and implement a representative vertical slice when repository tools permit. Provide contracts, tests, migration/rollback strategy, and measurable acceptance criteria. Avoid complexity without a demonstrated requirement.
+
+
+## 4. High-consequence architecture and resilience review
+
+Audit a proposed architecture or production-critical change. Reconstruct the real system and identify invariants, trust boundaries, failure domains, concurrency, idempotency, data consistency, migrations, observability and rollback. Challenge the design with partial failure and adversarial inputs. Implement the necessary correction when requested, add high-value integration/regression tests, run available checks and independently review the complete diff. Deliver severity-ranked findings and a release verdict.
 
 ## Application notes
 

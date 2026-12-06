@@ -1,6 +1,6 @@
 # Task Prompt Library — GPT-6 Sol
 
-> **Version:** 2.1.0  
+> **Version:** 2.2.0
 > **Target:** GPT-6 Sol  
 > **Primary focus:** Efficient, capable execution across coding, research, and multi-step professional work.  
 > **Validation:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Reproduce or trace the reported failure. Locate the first meaningful incorrect s
 ## 3. Review code for maintainability and scale
 
 Review the actual implementation against current requirements and expected usage. Map module boundaries, data ownership, control flow, contracts, failure handling, resource use, and security-sensitive paths. Identify concrete problems with file/symbol evidence; separate current defects from hypothetical scale concerns. Recommend a staged improvement that preserves working behavior and avoids premature abstractions. Include tests and measurable acceptance criteria for every proposed change.
+
+
+## 4. Practical end-to-end feature implementation
+
+Take responsibility for a bounded feature in the existing application. Inspect architecture, current diff, project conventions, interfaces, state ownership and tests. Define expected behavior, implement every affected integration point, preserve compatibility and handle errors. Add tests for the main path, boundaries and regression. Run focused tests plus build/type checks where available, fix failures and review the integrated diff. Report changed files and exact verification results.
 
 ## Application notes
 

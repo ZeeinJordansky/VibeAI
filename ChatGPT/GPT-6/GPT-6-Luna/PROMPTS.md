@@ -1,6 +1,6 @@
 # Task Prompt Library — GPT-6 Luna
 
-> **Version:** 2.1.0  
+> **Version:** 2.2.0
 > **Target:** GPT-6 Luna  
 > **Primary focus:** Fast, economical completion of focused and repetitive tasks.  
 > **Validation:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Read the target function, its caller, and nearest test. Reproduce the failure if
 ## 3. Generate or update small test coverage
 
 Inspect the existing test framework and conventions. Identify the missing behavior and write tests that assert observable outcomes rather than internal implementation details. Cover normal input, one boundary, and one invalid case if relevant. Keep test data deterministic. Do not claim tests pass unless run.
+
+
+## 4. Fast implementation for a well-specified task
+
+Implement a small, unambiguous change. Inspect project instructions, exact source and closest callers. Define one visible acceptance condition, make a complete focused patch and add a regression test. Run the shortest meaningful check, verify the resulting diff and report exact outcomes. Do not silently widen scope; stop and flag a deeper architectural, security or migration issue if discovered.
 
 ## Application notes
 

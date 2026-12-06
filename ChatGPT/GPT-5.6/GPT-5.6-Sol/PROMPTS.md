@@ -1,6 +1,6 @@
 # Task Prompt Library — GPT-5.6 Sol
 
-> **Version:** 2.1.0  
+> **Version:** 2.2.0
 > **Target:** GPT-5.6 Sol  
 > **Primary focus:** High-capability, efficient coding, research, cybersecurity, science, computer use, and design.  
 > **Validation:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Trace expected and actual behavior through the relevant code and inspect logs or
 ## 3. Compare engineering options
 
 Derive decision criteria from the user's requirements. Compare realistic options on reliability, correctness, performance, security, maintenance, integration effort, cost, and reversibility. Verify current library/API facts if tools are available. Recommend a clear default and identify the assumptions that could change it. Avoid generic best-practice lists detached from the codebase.
+
+
+## 4. End-to-end integration with a measurable acceptance gate
+
+Implement the requested feature in the existing repository. Inspect project instructions, working tree, architecture, contracts, relevant callers and tests. Map the change from entry point through state, domain logic and persistence to the visible result. Define acceptance criteria, implement the complete vertical slice, add tests for normal, boundary and failure behavior, run focused checks and inspect the diff. State what is implemented, what was executed and what remains unverified.
 
 ## Application notes
 

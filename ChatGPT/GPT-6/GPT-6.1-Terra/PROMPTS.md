@@ -1,6 +1,6 @@
 # Task Prompt Library — GPT-6.1 Terra
 
-> **Version:** 2.1.0  
+> **Version:** 2.2.0
 > **Target:** GPT-6.1 Terra  
 > **Primary focus:** Routine and medium-complexity professional tasks with a balance of speed and capability.  
 > **Validation:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Identify the exact workflow and expected/actual difference. Inspect the relevant
 ## 3. Prepare a concise technical review
 
 Review changed files and their callers. Look for defects in logic, validation, error handling, compatibility, security, resource lifecycle, and tests. Report actionable findings with exact locations and impact. Separate blockers from suggestions. Do not rewrite code merely to match personal style.
+
+
+## 4. Cross-domain system analysis and implementation handoff
+
+Analyze a complex system using source materials, architecture, operational evidence and user constraints. Build a model of components, dependencies, data flows, ownership and failure states. Identify evidence gaps, reconcile conflicting definitions and propose a proportionate solution. For coding requests, inspect actual source and use tools if available; if not, produce a file-by-file implementation specification with APIs, invariants, acceptance tests and migration implications. Never imply that a plan is an applied patch.
 
 ## Application notes
 

@@ -1,6 +1,6 @@
 # Task Prompt Library — GPT-6.2 Astra
 
-> **Version:** 2.1.0  
+> **Version:** 2.2.0
 > **Target:** GPT-6.2 Astra  
 > **Primary focus:** Advanced reasoning and complex coding across large professional tasks.  
 > **Validation:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Build an evidence timeline from logs, traces, code, request IDs, state transitio
 ## 3. Audit a high-risk code path
 
 Review a security- or reliability-critical code path from entry point to side effect. Identify trust boundaries, authentication/authorization decisions, input validation, serialization, data access, concurrency, secrets, logging, and resource limits. For every finding provide file/symbol, reachable preconditions, concrete impact, evidence, and remediation. Separate confirmed vulnerabilities from design concerns. Add or recommend tests for both vulnerable and corrected behavior.
+
+
+## 4. Adversarial design validation and complete remediation
+
+Challenge an important design or implementation before release. Trace all critical flows, inspect security and authorization boundaries, concurrency, data integrity, resource lifecycle, compatibility and rollback. Construct failure scenarios and discriminating tests. Fix confirmed defects when requested, add test coverage for exploited assumptions and run the strongest available suite. Separate confirmed defects from hypotheses and static-only risks. Finish with release blockers, verified fixes and residual risk.
 
 ## Application notes
 

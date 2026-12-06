@@ -1,6 +1,6 @@
 # Task Prompt Library — GPT-6.1 Sol
 
-> **Version:** 2.1.0  
+> **Version:** 2.2.0
 > **Target:** GPT-6.1 Sol  
 > **Primary focus:** Long-context professional workflows and large repository understanding; documented 500,000-token default context in Work and Codex.  
 > **Validation:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Reconstruct the project from available conversation history and repository artif
 ## 3. Analyze a multi-module regression
 
 Compare affected behavior across modules, versions, configuration, data models, and tests. Trace dependencies in both directions: upstream producers and downstream consumers. Identify the first contract or invariant violation and assess whether the change caused secondary failures. Add a regression matrix covering compatibility combinations. Propose a minimal fix and execute it where possible. Cite exact source locations and separate checked modules from unreviewed areas.
+
+
+## 4. Long-context project execution with continuity checkpoints
+
+Work on a multi-stage repository task. Inspect current source and project instructions, then maintain a concise evidence ledger with accepted decisions, file/symbol references, dependencies, constraints, changed paths, tests and open risks. Re-open critical sources before relying on summaries. Decompose work by dependency boundary, implement in verifiable slices and update the ledger after each checkpoint. Run integration tests and audit cross-module contracts before declaring completion.
 
 ## Application notes
 

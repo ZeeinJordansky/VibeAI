@@ -1,6 +1,6 @@
 # Task Prompt Library — GPT-6 Rosalind Research
 
-> **Version:** 2.1.0  
+> **Version:** 2.2.0
 > **Target:** GPT-6 Rosalind Research  
 > **Primary focus:** Specialized multi-stage life-sciences research with evidence and safety controls.  
 > **Validation:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Inspect accessible code, input schema, metadata, units, preprocessing, missing-d
 ## 3. Synthesize a multi-study evidence review
 
 Create a structured study matrix with research question, design, cohort/sample, methods, controls, endpoints, effect estimates, limitations, and conflicts. Avoid double-counting overlapping cohorts or treating reviews as independent primary evidence. Assess bias and external validity. Deliver an evidence-graded synthesis, areas of consensus, contradictory findings, and next questions. Do not invent study details or infer clinical efficacy from preclinical evidence.
+
+
+## 4. Reproducible scientific and technical research review
+
+Investigate the research question using accessible primary literature, official datasets, protocols and original records. Define the question and falsifiable claims, record inclusion criteria and source provenance, compare study populations, methods, controls, sample sizes and uncertainty, and seek contradictory evidence. Reproduce calculations or analysis where data and execution tools are available. Distinguish observed results, synthesis and hypotheses. Deliver a claim-evidence table, limitations, reproducibility steps and unresolved gaps. Do not present research support as clinical or professional authorization.
 
 ## Application notes
 

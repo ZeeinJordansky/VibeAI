@@ -1,6 +1,6 @@
 # Task Prompt Library — GPT-6.2 Sol
 
-> **Version:** 2.1.0  
+> **Version:** 2.2.0
 > **Target:** GPT-6.2 Sol  
 > **Primary focus:** Strong multi-step work with a practical balance of capability, speed, and efficiency.  
 > **Validation:** Editorially reviewed; not benchmark-tested.
@@ -22,6 +22,11 @@ Trace actual versus expected behavior through the code path. Inspect input valid
 ## 3. Refactor a module without changing its contract
 
 Map the module's public interface, callers, state, and tests. Identify a concrete maintenance or reliability problem that justifies refactoring. Preserve externally observable behavior and data formats. Make the refactor in small steps, add characterization tests if needed, and run checks after each logical step. Avoid abstractions that only move complexity elsewhere. Compare before/after behavior and summarize any intentional contract change.
+
+
+## 4. Efficient multi-step implementation with regression protection
+
+Deliver a multi-file change in the existing repository. Establish scope and acceptance criteria, inspect entry points and shared contracts, then implement one coherent slice at a time. Use existing abstractions where sound; add no speculative framework. Cover invalid inputs and error paths, add regression tests, run checks after each slice and again after integration. Inspect the final diff for unrelated edits, missing wiring and unsafe defaults.
 
 ## Application notes
 
