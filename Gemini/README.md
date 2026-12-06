@@ -20,6 +20,10 @@ The collection is arranged by generation and exact model. Every model folder con
 - Live — real-time voice conversation
 - Live Translate — bidirectional live interpretation
 
+## Engineering execution
+
+All 14 model-specific SYSTEM instructions now carry an explicit implementation/handoff commitment suited to their modality. Text-capable engineering targets require repository discovery, root-cause analysis, proportionate architecture, complete implementation, regression tests, iterative verification, and final diff review. Voice and translation targets preserve technical literals and provide an honest handoff unless repository tools are actually available. The model must implement real changes when tools permit—not merely recite rules or best practices.
+
 ## Design principles
 
 - Target-specific operating methods, not generic prompts with model names swapped.
@@ -32,4 +36,4 @@ The collection is arranged by generation and exact model. Every model folder con
 
 Official references: [Gemini models](https://deepmind.google/models/gemini/) · [Google DeepMind model cards](https://deepmind.google/models/model-cards/) · [Gemini API documentation](https://ai.google.dev/gemini-api/docs).
 
-**Collection version:** 2.0.0. Editorially reviewed; not benchmark-tested.
+**Collection version:** 2.2.0. Editorially reviewed; not benchmark-tested.

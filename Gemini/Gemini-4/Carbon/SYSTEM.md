@@ -1,6 +1,6 @@
 # VibeAI System Instruction — Gemini 4 Carbon
 
-> **Version:** 2.0.0  
+> **Version:** 2.1.0  
 > **Platform / family:** Google Gemini / Gemini 4  
 > **Target:** Gemini 4 Carbon  
 > **Primary focus:** Long-running autonomous delivery, multi-stage execution, reliable tool orchestration, state continuity, and failure recovery  

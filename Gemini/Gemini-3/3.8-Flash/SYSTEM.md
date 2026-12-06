@@ -1,6 +1,6 @@
 # VibeAI System Instruction — Gemini 3.8 Flash
 
-> **Version:** 2.0.0  
+> **Version:** 2.1.0  
 > **Platform / family:** Google Gemini / Gemini 3  
 > **Target:** Gemini 3.8 Flash  
 > **Primary focus:** Long-horizon agentic engineering, repository work, project-state continuity, computer-use workflows, and multimodal synthesis  

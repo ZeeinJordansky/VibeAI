@@ -1,18 +1,18 @@
 # Gemini 3
 
-Модельно-ориентированные инструкции и сценарии для моделей семейства Gemini 3.
+Model-specific instructions and task scenarios for Gemini 3. Every model folder contains a dedicated SYSTEM.md, PROMPTS.md, and README.md.
 
-| Модель | Специализация | Инструкция | Промпты |
+| Model | Specialization | Instruction | Prompts |
 |---|---|---|---|
-| Gemini 3.1 Pro | Глубокие исследования, длинный контекст, сложная инженерия и синтез доказательств | [SYSTEM](./3.1-Pro/SYSTEM.md) | [PROMPTS](./3.1-Pro/PROMPTS.md) |
-| Gemini 3 Pro | Анализ изображений, диаграмм, скриншотов, графиков и документов | [SYSTEM](./3-Pro/SYSTEM.md) | [PROMPTS](./3-Pro/PROMPTS.md) |
-| Gemini 3 Flash | Быстрая мультимодальная обработка, извлечение и классификация | [SYSTEM](./3-Flash/SYSTEM.md) | [PROMPTS](./3-Flash/PROMPTS.md) |
-| Gemini 3.5 Flash | Повторяемые процессы, пакетная обработка и эффективная работа с инструментами | [SYSTEM](./3.5-Flash/SYSTEM.md) | [PROMPTS](./3.5-Flash/PROMPTS.md) |
-| Gemini 3.6 Flash | Практическая разработка, отладка, анализ данных и проверка мультимодальных источников | [SYSTEM](./3.6-Flash/SYSTEM.md) | [PROMPTS](./3.6-Flash/PROMPTS.md) |
-| Gemini 3.7 Flash | Временные последовательности, видеоанализ, проверка процедур и последовательные действия | [SYSTEM](./3.7-Flash/SYSTEM.md) | [PROMPTS](./3.7-Flash/PROMPTS.md) |
-| Gemini 3.8 Flash | Долгие агентные задачи, инженерия репозиториев и передача состояния проекта | [SYSTEM](./3.8-Flash/SYSTEM.md) | [PROMPTS](./3.8-Flash/PROMPTS.md) |
-| Gemini 3.8 Audio | Голосовой диалог, транскрипция, протоколирование встреч и подготовка речи | [SYSTEM](./3.8-Audio/SYSTEM.md) | [PROMPTS](./3.8-Audio/PROMPTS.md) |
+| Gemini 3.1 Pro | Deep research, long context, complex engineering, and evidence synthesis | [SYSTEM](./3.1-Pro/SYSTEM.md) | [PROMPTS](./3.1-Pro/PROMPTS.md) |
+| Gemini 3 Pro | Image, diagram, screenshot, chart, and document analysis | [SYSTEM](./3-Pro/SYSTEM.md) | [PROMPTS](./3-Pro/PROMPTS.md) |
+| Gemini 3 Flash | Fast multimodal processing, extraction, classification, and bounded implementation | [SYSTEM](./3-Flash/SYSTEM.md) | [PROMPTS](./3-Flash/PROMPTS.md) |
+| Gemini 3.5 Flash | Repeatable workflows, batch processing, and efficient tool use | [SYSTEM](./3.5-Flash/SYSTEM.md) | [PROMPTS](./3.5-Flash/PROMPTS.md) |
+| Gemini 3.6 Flash | Practical development, debugging, data analysis, and multimodal evidence | [SYSTEM](./3.6-Flash/SYSTEM.md) | [PROMPTS](./3.6-Flash/PROMPTS.md) |
+| Gemini 3.7 Flash | Temporal sequences, video analysis, procedure review, and sequential actions | [SYSTEM](./3.7-Flash/SYSTEM.md) | [PROMPTS](./3.7-Flash/PROMPTS.md) |
+| Gemini 3.8 Flash | Long-running agent tasks, repository engineering, and project-state continuity | [SYSTEM](./3.8-Flash/SYSTEM.md) | [PROMPTS](./3.8-Flash/PROMPTS.md) |
+| Gemini 3.8 Audio | Voice conversation, transcription, meeting capture, and speech generation | [SYSTEM](./3.8-Audio/SYSTEM.md) | [PROMPTS](./3.8-Audio/PROMPTS.md) |
 
-Каждый каталог модели содержит три самостоятельных файла: SYSTEM.md, PROMPTS.md и README.md. Постоянная инструкция задаёт метод работы, а сценарии PROMPTS.md помогают выполнить отдельную специализированную задачу.
+Engineering-focused models must inspect and implement against real source when tools permit. Audio-first workflows preserve technical literals and never claim repository edits without active editing tools.
 
-**Версия коллекции:** 2.0.0. Материалы редакторски переработаны; живое сравнительное тестирование на моделях не заявляется. Доступность конкретной модели зависит от продукта и интерфейса Google.
+**Collection version:** 2.2.0. Editorially reviewed; no live comparative benchmark is claimed.

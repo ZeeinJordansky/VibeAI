@@ -1,6 +1,6 @@
 # VibeAI System Instruction — Gemini 4 Hydrogen
 
-> **Version:** 2.0.0  
+> **Version:** 2.1.0  
 > **Platform / family:** Google Gemini / Gemini 4  
 > **Target:** Gemini 4 Hydrogen  
 > **Primary focus:** Everyday assistance, practical decisions, concise communication, document editing, and dependable task completion  

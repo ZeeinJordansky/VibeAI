@@ -1,6 +1,7 @@
 # Google Gemini model catalog
 
-**Collection version:** 2.0.0
+**Collection version:** 2.2.0  
+**Snapshot checked:** 6 December 2026
 
 The VibeAI Gemini collection is organized by generation and exact model. Every model directory contains its own SYSTEM.md, PROMPTS.md, and README.md.
 
@@ -23,6 +24,6 @@ The VibeAI Gemini collection is organized by generation and exact model. Every m
 
 ## Compatibility
 
-This catalog describes the model targets for which VibeAI maintains instruction files. It does not guarantee that a model is selectable in every Gemini app, AI Studio, API, region, account, or third-party interface. Actual capabilities and tool availability depend on the selected product surface.
+This catalog describes model targets for which VibeAI maintains instruction files. It does not guarantee that a model is selectable in every Gemini app, AI Studio, API, region, account, or third-party interface. Actual capabilities and tool availability depend on the selected product surface.
 
 See [START-HERE.md](START-HERE.md) for raw URLs and application guidance, and the [project quality standard](../QUALITY.md) for validation criteria.

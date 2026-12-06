@@ -9,6 +9,9 @@
   <a href="README.md">English README</a> ·
   <a href="Gemini/START-HERE.md">Google Gemini</a> ·
   <a href="ChatGPT/START-HERE.md">ChatGPT</a> ·
+  <a href="Claude/START-HERE.md">Claude</a> ·
+  <a href="Grok/START-HERE.md">Grok</a> ·
+  <a href="Nemotron/START-HERE.md">Nemotron</a> ·
   <a href="QUALITY.md">Стандарт качества</a> ·
   <a href="https://github.com/ZeeinJordansky/VibeAI/issues">Обсуждения и ошибки</a>
 </p>
@@ -36,7 +39,18 @@ VibeAI — сопровождаемая библиотека версионир�
 - [Семейство GPT-6](ChatGPT/GPT-6/README.md)
 - [Семейство GPT-5.6](ChatGPT/GPT-5.6/README.md)
 
-В библиотеке ChatGPT выделены GPT-6 Sol, GPT-6 Astra, GPT-6.2 Astra и Sol, GPT-6.1 Sol и Terra, GPT-6 Luna, Rosalind Research, а также модели семейства GPT-5.6. Доступность зависит от интерфейса и аккаунта: Chat, Work, Codex и API показывают разные наборы моделей.
+### Anthropic Claude
+- [Каталог Claude и прямые ссылки](Claude/START-HERE.md)
+- [Семейство Claude 5](Claude/Claude-5/README.md)
+
+### xAI Grok
+- [Каталог Grok и прямые ссылки](Grok/START-HERE.md)
+- [Семейство Grok 4](Grok/Grok-4/README.md)
+
+### NVIDIA Nemotron
+- [Каталог Nemotron и прямые ссылки](Nemotron/START-HERE.md)
+- [Семейство Nemotron 3](Nemotron/Nemotron-3/README.md)
+- [Семейство Nemotron 3.5](Nemotron/Nemotron-3.5/README.md)
 
 ## Как использовать
 
@@ -50,6 +64,8 @@ VibeAI — сопровождаемая библиотека версионир�
 ## Как VibeAI подходит к программированию
 
 Инструкции для разработки требуют от ИИ не просто перечислять правила и давать общие советы. При наличии доступа к репозиторию ИИ должен изучить реальную архитектуру, проследить путь выполнения, выбрать обоснованное решение, внести изменения во все необходимые компоненты, написать тесты, запустить проверки, исправить обнаруженные проблемы и просмотреть итоговый diff.
+
+Методика адаптируется к роли модели: глубокая инженерная работа, быстрые изменения, мультиагентная координация, локальное выполнение или мультимодальный разбор инцидента. Если инструменты недоступны, ИИ обязан честно сообщить, что файлы не менял и проверки не запускал.
 
 При этом важно не впадать в крайности: не делать хрупкие однострочные заплатки там, где требуется полноценная интеграция, но и не усложнять простую задачу ненужной архитектурой.
 

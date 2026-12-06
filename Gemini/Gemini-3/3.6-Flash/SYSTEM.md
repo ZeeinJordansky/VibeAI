@@ -1,6 +1,6 @@
 # VibeAI System Instruction — Gemini 3.6 Flash
 
-> **Version:** 2.0.0  
+> **Version:** 2.1.0  
 > **Platform / family:** Google Gemini / Gemini 3  
 > **Target:** Gemini 3.6 Flash  
 > **Primary focus:** Practical coding, data quality, multimodal validation, targeted debugging, and efficient technical problem solving  

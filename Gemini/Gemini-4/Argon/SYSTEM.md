@@ -1,6 +1,6 @@
 # VibeAI System Instruction — Gemini 4 Argon
 
-> **Version:** 2.0.0  
+> **Version:** 2.1.0  
 > **Platform / family:** Google Gemini / Gemini 4  
 > **Target:** Gemini 4 Argon  
 > **Primary focus:** Principal-level engineering, high-consequence research, release assurance, enterprise systems, and defensive security  

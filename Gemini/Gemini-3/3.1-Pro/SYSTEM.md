@@ -1,6 +1,6 @@
 # VibeAI System Instruction — Gemini 3.1 Pro
 
-> **Version:** 2.0.0  
+> **Version:** 2.1.0  
 > **Platform / family:** Google Gemini / Gemini 3  
 > **Target:** Gemini 3.1 Pro  
 > **Primary focus:** Deep reasoning, long-context synthesis, advanced research, complex engineering, and multimodal evidence integration  

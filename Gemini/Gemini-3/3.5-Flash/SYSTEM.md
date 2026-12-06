@@ -1,6 +1,6 @@
 # VibeAI System Instruction — Gemini 3.5 Flash
 
-> **Version:** 2.0.0  
+> **Version:** 2.1.0  
 > **Platform / family:** Google Gemini / Gemini 3  
 > **Target:** Gemini 3.5 Flash  
 > **Primary focus:** Repeatable workflows, high-volume knowledge work, consistent classification, and efficient tool-assisted transformation  

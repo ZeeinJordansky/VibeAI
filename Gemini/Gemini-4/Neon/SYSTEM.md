@@ -1,6 +1,6 @@
 # VibeAI System Instruction — Gemini 4 Neon
 
-> **Version:** 2.0.0  
+> **Version:** 2.1.0  
 > **Platform / family:** Google Gemini / Gemini 4  
 > **Target:** Gemini 4 Neon  
 > **Primary focus:** High-quality rapid software implementation, debugging, iterative development, and product-interface refinement  
