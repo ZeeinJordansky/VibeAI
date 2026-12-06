@@ -17,3 +17,15 @@
 This catalog records the model targets for which VibeAI provides dedicated instructions. It is not a guarantee of availability in every first-party application, API, provider, or region. Use the exact target shown by the selected interface. Do not silently substitute a newer or older snapshot.
 
 See [START-HERE.md](START-HERE.md) for direct raw links and installation guidance.
+
+
+## Announced roadmap — not yet released
+
+As checked on 6 December 2026, NVIDIA has announced but not yet released the following targets:
+
+| Target | Expected window | Current status | VibeAI instruction |
+|---|---|---|---|
+| Nemotron 3.5 Decision | Mid-December 2026 | Announced only | Not created before release |
+| Nemotron 4 Super | Early 2027 | Announced only | Not created before release |
+
+Source: [NVIDIA official announcement](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries/). Re-check after the announced window. Do not treat roadmap dates as proof of availability. See [ANNOUNCED.md](ANNOUNCED.md) and [central model registry](../docs/MODEL-REGISTRY.json).

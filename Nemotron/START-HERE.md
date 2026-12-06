@@ -41,3 +41,8 @@ See [MODELS.md](MODELS.md) and [QUALITY.md](QUALITY.md) for the catalog and revi
 - [Instruction authoring standard](../docs/INSTRUCTION-STANDARD.md)
 
 Model identities, lifecycle and provider documentation are reviewed every 30 days. Run `python scripts/validate_catalog.py` before catalog changes.
+
+
+## Announced roadmap — not available yet
+
+See [NVIDIA announced targets and expected windows](./ANNOUNCED.md). These are tracked for follow-up only; no model-specific SYSTEM.md or PROMPTS.md directory is published until the release and exact serving target can be verified.

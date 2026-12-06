@@ -16,3 +16,11 @@
 - Expanded each model task prompt library with a dedicated workflow.
 - Added platform maintenance guidance and linked the central model registry.
 - Structural validation is automated; no new model-run benchmark claim is made.
+
+
+## 2.2.0 — 2026-12-06
+
+- Added a dated announced-only roadmap note for Nemotron 3.5 Decision and Nemotron 4 Super.
+- Clarified that unreleased roadmap items do not receive model instruction directories.
+- Added central registry and maintenance-policy links.
+- Validation is editorial/structural only; no new model-run benchmark is claimed.
