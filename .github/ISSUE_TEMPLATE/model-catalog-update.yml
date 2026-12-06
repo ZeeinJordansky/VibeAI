@@ -1,0 +1,48 @@
+name: Model catalog update
+description: Report a model release, rename, endpoint change, deprecation or retirement.
+title: "[Catalog] "
+labels: ["catalog", "documentation"]
+body:
+  - type: dropdown
+    id: change_type
+    attributes:
+      label: Change type
+      options:
+        - New model announcement
+        - New model release
+        - Model rename or replacement
+        - API or endpoint change
+        - Preview or access change
+        - Deprecation
+        - Retirement
+        - License or policy change
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: Provider and exact model/product name
+      placeholder: Provider / exact target
+    validations:
+      required: true
+  - type: input
+    id: official_source
+    attributes:
+      label: Official source URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: source_date
+    attributes:
+      label: Publication or announcement date
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Verified change and impact
+      description: Separate confirmed facts from inference; include API IDs, availability and migration implications only when officially documented.
+    validations:
+      required: true

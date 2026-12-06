@@ -1,0 +1,1030 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-06",
+  "repository": "https://github.com/ZeeinJordansky/VibeAI",
+  "review_policy": {
+    "default_interval_days": 30,
+    "ci_stale_threshold_days": 45,
+    "required_source_types": [
+      "official model card or model page",
+      "official release notes or API documentation"
+    ],
+    "status_values": [
+      "active",
+      "preview",
+      "restricted",
+      "announced",
+      "deprecation-scheduled",
+      "deprecated",
+      "retired"
+    ],
+    "principles": [
+      "A product experience is not a model identifier.",
+      "An API alias is not necessarily an immutable model snapshot.",
+      "A listed model does not imply user entitlement or regional availability.",
+      "Do not create a released-model directory for an announced future model.",
+      "Retired directories are preserved with migration guidance."
+    ]
+  },
+  "models": [
+    {
+      "platform": "ChatGPT",
+      "family": "GPT-5.6",
+      "name": "GPT 5.6 Luna",
+      "path": "ChatGPT/GPT-5.6/GPT-5.6-Luna",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt",
+        "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+        "https://help.openai.com/ru-ru/articles/9624314-model-release-notes"
+      ]
+    },
+    {
+      "platform": "ChatGPT",
+      "family": "GPT-5.6",
+      "name": "GPT 5.6 Sol Pro",
+      "path": "ChatGPT/GPT-5.6/GPT-5.6-Sol-Pro",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt",
+        "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+        "https://help.openai.com/ru-ru/articles/9624314-model-release-notes"
+      ]
+    },
+    {
+      "platform": "ChatGPT",
+      "family": "GPT-5.6",
+      "name": "GPT 5.6 Sol",
+      "path": "ChatGPT/GPT-5.6/GPT-5.6-Sol",
+      "target_type": "model",
+      "status": "deprecation-scheduled",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt",
+        "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+        "https://help.openai.com/ru-ru/articles/9624314-model-release-notes"
+      ],
+      "notes": "Provider-announced retirement date: 2026-12-23. Re-check official release notes at or after this date."
+    },
+    {
+      "platform": "ChatGPT",
+      "family": "GPT-5.6",
+      "name": "GPT 5.6 Terra",
+      "path": "ChatGPT/GPT-5.6/GPT-5.6-Terra",
+      "target_type": "model",
+      "status": "deprecation-scheduled",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt",
+        "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+        "https://help.openai.com/ru-ru/articles/9624314-model-release-notes"
+      ],
+      "notes": "Provider-announced retirement date: 2026-12-23. Re-check official release notes at or after this date."
+    },
+    {
+      "platform": "ChatGPT",
+      "family": "GPT-6",
+      "name": "GPT 6 Astra",
+      "path": "ChatGPT/GPT-6/GPT-6-Astra",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt",
+        "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+        "https://help.openai.com/ru-ru/articles/9624314-model-release-notes"
+      ]
+    },
+    {
+      "platform": "ChatGPT",
+      "family": "GPT-6",
+      "name": "GPT 6 Luna",
+      "path": "ChatGPT/GPT-6/GPT-6-Luna",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt",
+        "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+        "https://help.openai.com/ru-ru/articles/9624314-model-release-notes"
+      ]
+    },
+    {
+      "platform": "ChatGPT",
+      "family": "GPT-6",
+      "name": "GPT 6 Rosalind Research",
+      "path": "ChatGPT/GPT-6/GPT-6-Rosalind-Research",
+      "target_type": "model",
+      "status": "restricted",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt",
+        "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+        "https://help.openai.com/ru-ru/articles/9624314-model-release-notes"
+      ],
+      "notes": "Access is approval/research-gated; this entry does not imply entitlement."
+    },
+    {
+      "platform": "ChatGPT",
+      "family": "GPT-6",
+      "name": "GPT 6 Sol",
+      "path": "ChatGPT/GPT-6/GPT-6-Sol",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt",
+        "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+        "https://help.openai.com/ru-ru/articles/9624314-model-release-notes"
+      ]
+    },
+    {
+      "platform": "ChatGPT",
+      "family": "GPT-6",
+      "name": "GPT 6.1 Sol",
+      "path": "ChatGPT/GPT-6/GPT-6.1-Sol",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt",
+        "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+        "https://help.openai.com/ru-ru/articles/9624314-model-release-notes"
+      ]
+    },
+    {
+      "platform": "ChatGPT",
+      "family": "GPT-6",
+      "name": "GPT 6.1 Terra",
+      "path": "ChatGPT/GPT-6/GPT-6.1-Terra",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt",
+        "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+        "https://help.openai.com/ru-ru/articles/9624314-model-release-notes"
+      ]
+    },
+    {
+      "platform": "ChatGPT",
+      "family": "GPT-6",
+      "name": "GPT 6.2 Astra",
+      "path": "ChatGPT/GPT-6/GPT-6.2-Astra",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt",
+        "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+        "https://help.openai.com/ru-ru/articles/9624314-model-release-notes"
+      ]
+    },
+    {
+      "platform": "ChatGPT",
+      "family": "GPT-6",
+      "name": "GPT 6.2 Sol",
+      "path": "ChatGPT/GPT-6/GPT-6.2-Sol",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt",
+        "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+        "https://help.openai.com/ru-ru/articles/9624314-model-release-notes"
+      ]
+    },
+    {
+      "platform": "ChatGPT",
+      "family": "GPT-6",
+      "name": "GPT 6",
+      "path": "ChatGPT/GPT-6/GPT-6",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt",
+        "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+        "https://help.openai.com/ru-ru/articles/9624314-model-release-notes"
+      ]
+    },
+    {
+      "platform": "Gemini",
+      "family": "Gemini-3",
+      "name": "3 Flash",
+      "path": "Gemini/Gemini-3/3-Flash",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://deepmind.google/models/model-cards/",
+        "https://ai.google.dev/gemini-api/docs"
+      ]
+    },
+    {
+      "platform": "Gemini",
+      "family": "Gemini-3",
+      "name": "3 Pro",
+      "path": "Gemini/Gemini-3/3-Pro",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://deepmind.google/models/model-cards/",
+        "https://ai.google.dev/gemini-api/docs"
+      ]
+    },
+    {
+      "platform": "Gemini",
+      "family": "Gemini-3",
+      "name": "3.1 Pro",
+      "path": "Gemini/Gemini-3/3.1-Pro",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://deepmind.google/models/model-cards/",
+        "https://ai.google.dev/gemini-api/docs"
+      ]
+    },
+    {
+      "platform": "Gemini",
+      "family": "Gemini-3",
+      "name": "3.5 Flash",
+      "path": "Gemini/Gemini-3/3.5-Flash",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://deepmind.google/models/model-cards/",
+        "https://ai.google.dev/gemini-api/docs"
+      ]
+    },
+    {
+      "platform": "Gemini",
+      "family": "Gemini-3",
+      "name": "3.6 Flash",
+      "path": "Gemini/Gemini-3/3.6-Flash",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://deepmind.google/models/model-cards/",
+        "https://ai.google.dev/gemini-api/docs"
+      ]
+    },
+    {
+      "platform": "Gemini",
+      "family": "Gemini-3",
+      "name": "3.7 Flash",
+      "path": "Gemini/Gemini-3/3.7-Flash",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://deepmind.google/models/model-cards/",
+        "https://ai.google.dev/gemini-api/docs"
+      ]
+    },
+    {
+      "platform": "Gemini",
+      "family": "Gemini-3",
+      "name": "3.8 Audio",
+      "path": "Gemini/Gemini-3/3.8-Audio",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://deepmind.google/models/model-cards/",
+        "https://ai.google.dev/gemini-api/docs"
+      ]
+    },
+    {
+      "platform": "Gemini",
+      "family": "Gemini-3",
+      "name": "3.8 Flash",
+      "path": "Gemini/Gemini-3/3.8-Flash",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://deepmind.google/models/model-cards/",
+        "https://ai.google.dev/gemini-api/docs"
+      ]
+    },
+    {
+      "platform": "Gemini",
+      "family": "Gemini-4",
+      "name": "Argon",
+      "path": "Gemini/Gemini-4/Argon",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://deepmind.google/models/model-cards/",
+        "https://ai.google.dev/gemini-api/docs"
+      ]
+    },
+    {
+      "platform": "Gemini",
+      "family": "Gemini-4",
+      "name": "Carbon",
+      "path": "Gemini/Gemini-4/Carbon",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://deepmind.google/models/model-cards/",
+        "https://ai.google.dev/gemini-api/docs"
+      ]
+    },
+    {
+      "platform": "Gemini",
+      "family": "Gemini-4",
+      "name": "Hydrogen",
+      "path": "Gemini/Gemini-4/Hydrogen",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://deepmind.google/models/model-cards/",
+        "https://ai.google.dev/gemini-api/docs"
+      ]
+    },
+    {
+      "platform": "Gemini",
+      "family": "Gemini-4",
+      "name": "Live Translate",
+      "path": "Gemini/Gemini-4/Live-Translate",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://deepmind.google/models/model-cards/",
+        "https://ai.google.dev/gemini-api/docs"
+      ]
+    },
+    {
+      "platform": "Gemini",
+      "family": "Gemini-4",
+      "name": "Live",
+      "path": "Gemini/Gemini-4/Live",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://deepmind.google/models/model-cards/",
+        "https://ai.google.dev/gemini-api/docs"
+      ]
+    },
+    {
+      "platform": "Gemini",
+      "family": "Gemini-4",
+      "name": "Neon",
+      "path": "Gemini/Gemini-4/Neon",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://deepmind.google/models/model-cards/",
+        "https://ai.google.dev/gemini-api/docs"
+      ]
+    },
+    {
+      "platform": "Claude",
+      "family": "Claude-5",
+      "name": "Claude Fable 5.2",
+      "path": "Claude/Claude-5/Claude-Fable-5.2",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://www.anthropic.com/news/models",
+        "https://docs.anthropic.com/en/docs/about-claude/models/overview"
+      ]
+    },
+    {
+      "platform": "Claude",
+      "family": "Claude-5",
+      "name": "Claude Haiku 5.5",
+      "path": "Claude/Claude-5/Claude-Haiku-5.5",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://www.anthropic.com/news/models",
+        "https://docs.anthropic.com/en/docs/about-claude/models/overview"
+      ]
+    },
+    {
+      "platform": "Claude",
+      "family": "Claude-5",
+      "name": "Claude Mythos 5.2",
+      "path": "Claude/Claude-5/Claude-Mythos-5.2",
+      "target_type": "model",
+      "status": "restricted",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://www.anthropic.com/news/models",
+        "https://docs.anthropic.com/en/docs/about-claude/models/overview"
+      ],
+      "notes": "Access is restricted and approval-gated; this entry does not imply entitlement."
+    },
+    {
+      "platform": "Claude",
+      "family": "Claude-5",
+      "name": "Claude Opus 5.5",
+      "path": "Claude/Claude-5/Claude-Opus-5.5",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://www.anthropic.com/news/models",
+        "https://docs.anthropic.com/en/docs/about-claude/models/overview"
+      ]
+    },
+    {
+      "platform": "Claude",
+      "family": "Claude-5",
+      "name": "Claude Sonnet 5.5",
+      "path": "Claude/Claude-5/Claude-Sonnet-5.5",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://www.anthropic.com/news/models",
+        "https://docs.anthropic.com/en/docs/about-claude/models/overview"
+      ]
+    },
+    {
+      "platform": "Grok",
+      "family": "Grok-4",
+      "name": "Grok 4.20 Multi Agent",
+      "path": "Grok/Grok-4/Grok-4.20-Multi-Agent",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://x.ai/news/grok-4-7",
+        "https://docs.x.ai/docs/models"
+      ]
+    },
+    {
+      "platform": "Grok",
+      "family": "Grok-4",
+      "name": "Grok 4.20 Non Reasoning",
+      "path": "Grok/Grok-4/Grok-4.20-Non-Reasoning",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://x.ai/news/grok-4-7",
+        "https://docs.x.ai/docs/models"
+      ]
+    },
+    {
+      "platform": "Grok",
+      "family": "Grok-4",
+      "name": "Grok 4.20 Reasoning",
+      "path": "Grok/Grok-4/Grok-4.20-Reasoning",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://x.ai/news/grok-4-7",
+        "https://docs.x.ai/docs/models"
+      ]
+    },
+    {
+      "platform": "Grok",
+      "family": "Grok-4",
+      "name": "Grok 4.3",
+      "path": "Grok/Grok-4/Grok-4.3",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://x.ai/news/grok-4-7",
+        "https://docs.x.ai/docs/models"
+      ]
+    },
+    {
+      "platform": "Grok",
+      "family": "Grok-4",
+      "name": "Grok 4.5",
+      "path": "Grok/Grok-4/Grok-4.5",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://x.ai/news/grok-4-7",
+        "https://docs.x.ai/docs/models"
+      ]
+    },
+    {
+      "platform": "Grok",
+      "family": "Grok-4",
+      "name": "Grok 4.6",
+      "path": "Grok/Grok-4/Grok-4.6",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://x.ai/news/grok-4-7",
+        "https://docs.x.ai/docs/models"
+      ]
+    },
+    {
+      "platform": "Grok",
+      "family": "Grok-4",
+      "name": "Grok 4.7",
+      "path": "Grok/Grok-4/Grok-4.7",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://x.ai/news/grok-4-7",
+        "https://docs.x.ai/docs/models"
+      ]
+    },
+    {
+      "platform": "Nemotron",
+      "family": "Nemotron-3.5",
+      "name": "Nemotron 3.5 Bolt 74B A9B",
+      "path": "Nemotron/Nemotron-3.5/Nemotron-3.5-Bolt-74B-A9B",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries/",
+        "https://build.nvidia.com/explore/discover"
+      ]
+    },
+    {
+      "platform": "Nemotron",
+      "family": "Nemotron-3.5",
+      "name": "Nemotron 3.5 Bolt E4B",
+      "path": "Nemotron/Nemotron-3.5/Nemotron-3.5-Bolt-E4B",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries/",
+        "https://build.nvidia.com/explore/discover"
+      ]
+    },
+    {
+      "platform": "Nemotron",
+      "family": "Nemotron-3.5",
+      "name": "Nemotron 3.5 Lightning 30B A3B",
+      "path": "Nemotron/Nemotron-3.5/Nemotron-3.5-Lightning-30B-A3B",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries/",
+        "https://build.nvidia.com/explore/discover"
+      ]
+    },
+    {
+      "platform": "Nemotron",
+      "family": "Nemotron-3.5",
+      "name": "Nemotron 3.5 Super VL 120B A12B",
+      "path": "Nemotron/Nemotron-3.5/Nemotron-3.5-Super-VL-120B-A12B",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries/",
+        "https://build.nvidia.com/explore/discover"
+      ]
+    },
+    {
+      "platform": "Nemotron",
+      "family": "Nemotron-3",
+      "name": "Nemotron 3 Nano Omni 30B A3B Reasoning",
+      "path": "Nemotron/Nemotron-3/Nemotron-3-Nano-Omni-30B-A3B-Reasoning",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries/",
+        "https://build.nvidia.com/explore/discover"
+      ]
+    },
+    {
+      "platform": "Nemotron",
+      "family": "Nemotron-3",
+      "name": "Nemotron 3 Ultra 550B A55B",
+      "path": "Nemotron/Nemotron-3/Nemotron-3-Ultra-550B-A55B",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries/",
+        "https://build.nvidia.com/explore/discover"
+      ]
+    },
+    {
+      "platform": "Kimi",
+      "family": "Kimi-K2",
+      "name": "Kimi K2.7 Code",
+      "path": "Kimi/Kimi-K2/Kimi-K2.7-Code",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://forum.moonshot.ai/c/announcement/5"
+      ]
+    },
+    {
+      "platform": "Kimi",
+      "family": "Kimi-K3",
+      "name": "Kimi K3",
+      "path": "Kimi/Kimi-K3/Kimi-K3",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://www.moonshot.ai/"
+      ]
+    },
+    {
+      "platform": "Kimi",
+      "family": "Kimi-K3",
+      "name": "Kimi K3.1 Pro",
+      "path": "Kimi/Kimi-K3/Kimi-K3.1-Pro",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://www.moonshot.ai/"
+      ]
+    },
+    {
+      "platform": "Qwen",
+      "family": "Qwen-3",
+      "name": "Qwen3.8 Flash",
+      "path": "Qwen/Qwen-3/Qwen3.8-Flash",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+      ]
+    },
+    {
+      "platform": "Qwen",
+      "family": "Qwen-3",
+      "name": "Qwen Audio 3.1 Live",
+      "path": "Qwen/Qwen-3/Qwen-Audio-3.1-Live",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+      ]
+    },
+    {
+      "platform": "Qwen",
+      "family": "Qwen-4",
+      "name": "Qwen4 Max",
+      "path": "Qwen/Qwen-4/Qwen4-Max",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+      ]
+    },
+    {
+      "platform": "Qwen",
+      "family": "Qwen-4",
+      "name": "Qwen4 35B A3B",
+      "path": "Qwen/Qwen-4/Qwen4-35B-A3B",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+      ]
+    },
+    {
+      "platform": "DeepSeek",
+      "family": "DeepSeek-V4",
+      "name": "DeepSeek V4 Pro",
+      "path": "DeepSeek/DeepSeek-V4/DeepSeek-V4-Pro",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://api-docs.deepseek.com/updates/"
+      ],
+      "api_id": "deepseek-v4-pro",
+      "api_id_note": "Verify routing and availability from the provider's current API documentation before production use."
+    },
+    {
+      "platform": "DeepSeek",
+      "family": "DeepSeek-V4.1",
+      "name": "DeepSeek V4.1 Flash",
+      "path": "DeepSeek/DeepSeek-V4.1/DeepSeek-V4.1-Flash",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://api-docs.deepseek.com/updates/"
+      ],
+      "api_id": "deepseek-flash",
+      "api_id_note": "Verify routing and availability from the provider's current API documentation before production use."
+    },
+    {
+      "platform": "Mistral",
+      "family": "Mistral-4",
+      "name": "Mistral Large 4",
+      "path": "Mistral/Mistral-4/Mistral-Large-4",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://docs.mistral.ai/models"
+      ]
+    },
+    {
+      "platform": "Mistral",
+      "family": "Mistral-4",
+      "name": "Mistral Small 4",
+      "path": "Mistral/Mistral-4/Mistral-Small-4",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://docs.mistral.ai/models"
+      ]
+    },
+    {
+      "platform": "Mistral",
+      "family": "Ministral-3",
+      "name": "Ministral 3 14B",
+      "path": "Mistral/Ministral-3/Ministral-3-14B",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://docs.mistral.ai/models"
+      ]
+    },
+    {
+      "platform": "Mistral",
+      "family": "Ministral-3",
+      "name": "Ministral 3 8B",
+      "path": "Mistral/Ministral-3/Ministral-3-8B",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://docs.mistral.ai/models"
+      ]
+    },
+    {
+      "platform": "Mistral",
+      "family": "Ministral-3",
+      "name": "Ministral 3 3B",
+      "path": "Mistral/Ministral-3/Ministral-3-3B",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://docs.mistral.ai/models"
+      ]
+    },
+    {
+      "platform": "Mistral",
+      "family": "Magistral",
+      "name": "Magistral Medium",
+      "path": "Mistral/Magistral/Magistral-Medium",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://docs.mistral.ai/models"
+      ]
+    },
+    {
+      "platform": "Mistral",
+      "family": "Magistral",
+      "name": "Magistral Small",
+      "path": "Mistral/Magistral/Magistral-Small",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://docs.mistral.ai/models"
+      ]
+    },
+    {
+      "platform": "GLM",
+      "family": "GLM-5",
+      "name": "GLM 5.3 Flash",
+      "path": "GLM/GLM-5/GLM-5.3-Flash",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://open.bigmodel.cn/",
+        "https://docs.z.ai/"
+      ]
+    },
+    {
+      "platform": "GitHubCopilot",
+      "family": "Copilot-Product",
+      "name": "Copilot Chat",
+      "path": "GitHubCopilot/Copilot-Product/Copilot-Chat",
+      "target_type": "product_experience",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://docs.github.com/en/copilot/reference/ai-models/supported-models"
+      ]
+    },
+    {
+      "platform": "GitHubCopilot",
+      "family": "Copilot-Product",
+      "name": "Copilot Coding Agent",
+      "path": "GitHubCopilot/Copilot-Product/Copilot-Coding-Agent",
+      "target_type": "product_experience",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://docs.github.com/en/copilot/using-github-copilot/coding-agent"
+      ]
+    },
+    {
+      "platform": "GitHubCopilot",
+      "family": "Copilot-Product",
+      "name": "Copilot CLI",
+      "path": "GitHubCopilot/Copilot-Product/Copilot-CLI",
+      "target_type": "product_experience",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://docs.github.com/en/copilot/using-github-copilot/copilot-cli"
+      ]
+    },
+    {
+      "platform": "Llama",
+      "family": "Llama-4",
+      "name": "Llama 4 Scout",
+      "path": "Llama/Llama-4/Llama-4-Scout",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://github.com/meta-llama/llama-models"
+      ]
+    },
+    {
+      "platform": "Llama",
+      "family": "Llama-4",
+      "name": "Llama 4 Maverick",
+      "path": "Llama/Llama-4/Llama-4-Maverick",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://github.com/meta-llama/llama-models"
+      ]
+    },
+    {
+      "platform": "Gemma",
+      "family": "Gemma-4",
+      "name": "Gemma 4 E4B",
+      "path": "Gemma/Gemma-4/Gemma-4-E4B",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://ai.google.dev/gemma/docs"
+      ]
+    },
+    {
+      "platform": "Gemma",
+      "family": "Gemma-4",
+      "name": "Gemma 4 12B",
+      "path": "Gemma/Gemma-4/Gemma-4-12B",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemma-4-12B/"
+      ]
+    },
+    {
+      "platform": "Gemma",
+      "family": "Gemma-4",
+      "name": "Gemma 4 26B MoE",
+      "path": "Gemma/Gemma-4/Gemma-4-26B-MoE",
+      "target_type": "model",
+      "status": "active",
+      "last_verified": "2026-12-06",
+      "review_interval_days": 30,
+      "sources": [
+        "https://ai.google.dev/gemma/docs"
+      ]
+    }
+  ],
+  "announced": [
+    {
+      "platform": "Nemotron",
+      "family": "Nemotron-3.5",
+      "name": "Nemotron 3.5 Decision",
+      "status": "announced",
+      "availability": "not yet released as of 2026-12-06",
+      "expected_window": "mid-December 2026",
+      "source": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries/",
+      "instruction_folder_created": false
+    },
+    {
+      "platform": "Nemotron",
+      "family": "Nemotron-4",
+      "name": "Nemotron 4 Super",
+      "status": "announced",
+      "availability": "not yet released as of 2026-12-06",
+      "expected_window": "early 2027",
+      "source": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries/",
+      "instruction_folder_created": false
+    }
+  ]
+}
