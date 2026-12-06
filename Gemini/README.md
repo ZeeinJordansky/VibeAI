@@ -1,21 +1,35 @@
 # VibeAI — Google Gemini
 
-A model-specific library of persistent instructions for Gemini 3 and Gemini 4. Every model has its own operating standard; instructions are self-contained and do not require a separate task prompt.
+A model-specific library of persistent operating instructions and task workflows for Gemini 3 and Gemini 4.
 
 ## Start here
-- [Choose a model and open its direct instruction URL](START-HERE.md)
+
+- [Choose a model and open its direct instruction and prompt links](START-HERE.md)
 - [Model catalog](MODELS.md)
 - [Quality standard](QUALITY.md)
 - [Changelog](CHANGELOG.md)
 - [Contribution guide](CONTRIBUTING.md)
 
+## Collection structure
+
+The collection is arranged by generation and exact model. Every model folder contains SYSTEM.md, PROMPTS.md, and README.md. Six Gemini 4 models also include a focused playbook in a nested prompts directory for a deeper workflow:
+- Argon — principal engineering review
+- Carbon — long-horizon delivery operations
+- Neon — rapid evidence-driven development
+- Hydrogen — practical task completion
+- Live — real-time voice conversation
+- Live Translate — bidirectional live interpretation
+
 ## Design principles
-- Model-specific, not generic name-swapped prompts.
-- Self-contained instructions without user-filled placeholders.
-- Clear boundaries around tool availability and external actions.
-- Evidence-based claims and explicit uncertainty.
+
+- Target-specific operating methods, not generic prompts with model names swapped.
+- Self-contained scenarios without mandatory user-filled placeholders.
+- Explicit evidence, uncertainty, source, and tool boundaries.
+- Verification and failure recovery for consequential work.
 - Editorial review kept separate from empirical testing.
 
-**Compatibility note:** link fetching depends on the Gemini interface. A URL cannot force a model to retrieve or persist an instruction. See [START-HERE.md](START-HERE.md).
+**Compatibility note:** a URL cannot force a model to retrieve or persist an instruction. Tool and modality availability depends on the active Gemini interface. See [START-HERE.md](START-HERE.md).
 
 Official references: [Gemini models](https://deepmind.google/models/gemini/) · [Google DeepMind model cards](https://deepmind.google/models/model-cards/) · [Gemini API documentation](https://ai.google.dev/gemini-api/docs).
+
+**Collection version:** 2.0.0. Editorially reviewed; not benchmark-tested.
