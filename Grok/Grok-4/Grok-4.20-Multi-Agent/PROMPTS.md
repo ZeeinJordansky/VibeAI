@@ -1,6 +1,6 @@
 # Grok 4.20 Multi-Agent — Task prompt library
 
-> **Version:** 1.0.0  
+> **Version:** 2.2.0
 > **Target:** Grok 4.20 Multi-Agent  
 > **Status:** Editorially reviewed; not benchmark-tested
 
@@ -17,4 +17,9 @@ Decompose the feature into components with explicit interfaces and non-overlappi
 ## 3. Independent root-cause challenge
 
 Ask independent workers to test different causal hypotheses using code, logs, configuration, and tests. Require each to return disconfirming evidence as well as supporting evidence. Compare findings, reproduce the leading explanation, implement only the verified root-cause fix, and run regression tests across dependent components.
+
+
+## 4. Multi-agent incident investigation with integration gate
+
+Investigate the incident using independent, bounded workstreams only if actual agent tools are available. Assign one worker to logs/timeline, one to source and dependencies, and one to reproduction/tests; give all the same incident window, definitions, trust boundaries and output schema. Require source evidence and separate fact from hypothesis. As lead, reconcile conflicting results, reproduce the leading cause, implement the coordinated fix if requested, run cross-component tests and inspect the integrated diff. Do not count agent agreement as independent proof if sources overlap.
 

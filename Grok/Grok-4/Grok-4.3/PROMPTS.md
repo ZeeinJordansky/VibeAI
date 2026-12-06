@@ -1,6 +1,6 @@
 # Grok 4.3 — Task prompt library
 
-> **Version:** 1.0.0  
+> **Version:** 2.2.0
 > **Target:** Grok 4.3  
 > **Status:** Editorially reviewed; not benchmark-tested
 
@@ -17,4 +17,9 @@ Identify the old and new contracts, compatibility window, data conversion, rollo
 ## 3. Synthesize a large specification into code changes
 
 Extract requirements and contradictions from the supplied documents. Map each requirement to an existing component or a clearly identified new boundary. Preserve source references, define measurable acceptance criteria, implement the required changes, and test both requirement coverage and negative cases.
+
+
+## 4. Long-context specification-to-implementation trace
+
+Translate a large specification and repository into a verified change. Build a traceability matrix linking each requirement to source files, symbols, contracts, implementation tasks and tests. Identify contradictory or missing requirements before coding. Preserve invariants across modules and stage the change by dependency. Implement through available tools, add tests per requirement, run compatibility and integration checks, and review the diff. List each requirement as implemented, verified, blocked or unresolved with evidence.
 

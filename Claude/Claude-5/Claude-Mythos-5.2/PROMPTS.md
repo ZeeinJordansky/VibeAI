@@ -1,6 +1,6 @@
 # Claude Mythos 5.2 — Task prompt library
 
-> **Version:** 1.0.0  
+> **Version:** 2.2.0
 > **Target:** Claude Mythos 5.2  
 > **Status:** Editorially reviewed; not benchmark-tested
 
@@ -17,4 +17,9 @@ Take the supplied vulnerability finding and trace it through the real implementa
 ## 3. Reproducible research protocol review
 
 Review the supplied research protocol for provenance, controls, confounders, reproducibility, uncertainty, and safety boundaries. Separate measured observations from interpretations. Identify the smallest experiment that can distinguish the competing explanations. Produce a reproducible procedure, expected evidence, stop conditions, and independent-review requirements. Do not invent experimental results or imply that an unperformed test succeeded.
+
+
+## 4. Authorized defensive security assessment and remediation
+
+Within the explicitly authorized systems only, map assets, trust boundaries, identity and permitted testing scope. Inspect source, dependencies, configuration and security controls. For each suspected weakness establish a reachable path, preconditions, evidence and impact; do not infer exploitability from a pattern alone. Use safe validation and a minimal reproduction. Implement a focused remediation where requested, add regression tests for allowed and denied behavior, run relevant checks and inspect the diff for new attack paths. Deliver findings, authorization scope, remediation, verification and residual risk. Do not bypass access controls or perform out-of-scope testing.
 

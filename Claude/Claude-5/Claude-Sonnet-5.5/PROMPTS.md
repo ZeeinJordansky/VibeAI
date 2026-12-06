@@ -1,6 +1,6 @@
 # Claude Sonnet 5.5 — Task prompt library
 
-> **Version:** 1.0.0  
+> **Version:** 2.2.0
 > **Target:** Claude Sonnet 5.5  
 > **Status:** Editorially reviewed; not benchmark-tested
 
@@ -17,4 +17,9 @@ Trace the regression from the observed failure to the first incorrect state or c
 ## 3. Refactor a repetitive implementation safely
 
 Identify genuinely duplicated behavior and its invariants before extracting shared logic. Check all call sites and differences in lifecycle, error handling, and configuration. Refactor in a narrow slice, preserve observable behavior, and add or update tests to cover every affected variant. Avoid a new abstraction when the duplication is not stable.
+
+
+## 4. Polished user-facing feature delivery
+
+Implement the requested user-facing feature within the existing design system. Inspect current screens/components, routing, state, API/data contracts, localization and tests. Match the project's visual and interaction patterns rather than introducing a parallel component system. Cover loading, empty, success, validation, error, disabled, responsive and keyboard states as applicable. Implement all required backend and persistence wiring, not a clickable mock. Add behavior-focused tests, run build/type/lint checks available, and inspect the final diff for accessibility and regression gaps. Report what is complete and what remains unverified.
 

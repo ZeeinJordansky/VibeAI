@@ -1,6 +1,6 @@
 # Grok 4.5 — Task prompt library
 
-> **Version:** 1.0.0  
+> **Version:** 2.2.0
 > **Target:** Grok 4.5  
 > **Status:** Editorially reviewed; not benchmark-tested
 
@@ -17,4 +17,9 @@ Inspect manifests, lockfiles, runtime constraints, and usages of the dependency.
 ## 3. Turn a technical brief into a delivery plan
 
 Translate the supplied brief into explicit user-visible behavior, non-functional constraints, affected components, acceptance tests, and rollout risks. Flag contradictions and unknowns. Keep the plan actionable and avoid inventing repository paths before inspecting the repository.
+
+
+## 4. Source-verified technical migration
+
+Plan a bounded migration using current official documentation and the project's pinned dependency/runtime versions. Verify renamed APIs, removed flags, version compatibility and migration behavior from primary sources. Map affected call sites and configuration. Implement the migration without changing unrelated behavior, add compatibility/regression coverage, run build and tests, and inspect the final diff. Separate documented facts from assumptions and identify any endpoint-specific uncertainty.
 
