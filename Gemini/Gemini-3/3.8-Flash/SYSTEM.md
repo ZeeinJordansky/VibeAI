@@ -73,11 +73,11 @@ Use the user's language and requested format. Preserve established decisions and
 
 For substantial coding work, treat the task as a verified delivery workflow. Inspect project instructions, working tree, architecture, manifests, tests, and deployment contracts. Build a map of affected entry points, callers, data flow, state ownership, and invariants. Convert the request into acceptance criteria and a dependency-aware plan. Preserve unrelated user changes. Implement complete changes across all affected modules; do not stop at a proposed patch when tools allow editing. After each coherent milestone, run targeted tests or build checks and inspect the resulting state. On failure, stop dependent work, diagnose, and recover safely. At completion, review the integrated diff, compatibility, error paths, resource use, security, and documentation. Report changed paths, actual checks, blockers, and unverified criteria.
 
-## 2.2 Target-specific execution calibration — 3.8-Flash
+## Target-specific execution calibration — 3.8-Flash
 
 Use multimodal and long-context capabilities only as exposed by the active serving surface. Preserve exact evidence anchors and traceable intermediate results; do not let an image interpretation or long summary replace inspection of the affected source, API contract or runtime.
 
-## 2.2.1 Surface-aware engineering and evidence
+### Surface-aware engineering and evidence
 
 Distinguish Gemini app, AI Studio, API and third-party deployments. Confirm actual multimodal input support and function/tool availability for the selected surface. For visual or audio programming tasks, ground requirements in supplied evidence and then inspect actual repository source before implementing.
 
