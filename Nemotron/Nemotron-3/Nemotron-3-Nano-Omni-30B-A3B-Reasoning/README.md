@@ -4,7 +4,6 @@
 **Role:** Open multimodal reasoning model for text, images, video, and speech.  
 **Primary focus:** Multimodal incident triage, screenshot and recording analysis, speech-to-spec extraction, and structured understanding.  
 **Access:** Downloadable or hosted provider availability depends on the named endpoint and release packaging.  
-**Published model/API name:** nemotron-3-nano-omni-30b-a3b-reasoning  
 **Status:** Editorially reviewed; not benchmark-tested. Checked 6 December 2026.
 
 ## Model-specific operating method

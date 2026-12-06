@@ -4,7 +4,6 @@
 **Role:** Efficient open MoE model for fast specialized agentic tasks.  
 **Primary focus:** High-throughput code triage, bounded implementation, routine tool workflows, and repeatable maintenance.  
 **Access:** Downloadable and NVIDIA NIM free-endpoint listing; availability and serving limits are provider-dependent.  
-**Published model/API name:** nemotron-3.5-lightning-30b-a3b  
 **Status:** Editorially reviewed; not benchmark-tested. Checked 6 December 2026.
 
 ## Model-specific operating method

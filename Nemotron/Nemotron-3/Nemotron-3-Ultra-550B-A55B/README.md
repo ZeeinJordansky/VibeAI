@@ -4,7 +4,6 @@
 **Role:** Large open-weight reasoning and agentic model for demanding long-context work.  
 **Primary focus:** Complex coding, planning, tool calling, large context analysis, and high-capability self-hosted or hosted inference.  
 **Access:** Downloadable open model and supported NVIDIA NIM endpoint; infrastructure and serving requirements are substantial.  
-**Published model/API name:** nemotron-3-ultra-550b-a55b  
 **Documented context:** 1M tokens in the NVIDIA model listing  
 **Status:** Editorially reviewed; not benchmark-tested. Checked 6 December 2026.
 

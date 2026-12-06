@@ -4,7 +4,6 @@
 **Role:** Early-access multimodal reasoning model for agentic, coding, and tool-calling workloads.  
 **Primary focus:** Complex multimodal software agents, visual coding workflows, long-context reasoning, and tool-assisted implementation.  
 **Access:** Early-access model listing on NVIDIA NIM at the time checked; access depends on endpoint eligibility.  
-**Published model/API name:** nemotron-3.5-super-vl-120b-a12b  
 **Status:** Editorially reviewed; not benchmark-tested. Checked 6 December 2026.
 
 ## Model-specific operating method
