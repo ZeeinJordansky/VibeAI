@@ -1,15 +1,21 @@
 # VibeAI — Google Gemini
 
-Модельно-специфичная библиотека системных инструкций и рабочих промптов. Одна модель — собственная система поведения и собственные task prompts; материалы не клонируются заменой названия.
+A model-specific library of persistent instructions for Gemini 3 and Gemini 4. Every model has its own operating standard; instructions are self-contained and do not require a separate task prompt.
 
-## Навигация
-- [Каталог моделей](MODELS.md)
-- [Gemini 3](Gemini-3/README.md)
-- [Gemini 4](Gemini-4/README.md)
-- [Правила участия](CONTRIBUTING.md)
+## Start here
+- [Choose a model and open its direct instruction URL](START-HERE.md)
+- [Model catalog](MODELS.md)
+- [Quality standard](QUALITY.md)
+- [Changelog](CHANGELOG.md)
+- [Contribution guide](CONTRIBUTING.md)
 
-Промпты улучшают постановку задачи, рабочий процесс, формат результата и самопроверку. Они не гарантируют benchmark-прирост и не добавляют модели отсутствующие инструменты.
+## Design principles
+- Model-specific, not generic name-swapped prompts.
+- Self-contained instructions without user-filled placeholders.
+- Clear boundaries around tool availability and external actions.
+- Evidence-based claims and explicit uncertainty.
+- Editorial review kept separate from empirical testing.
 
-Статусы: draft — не проверено; reviewed — редакторски проверено; tested — фактически проверено на указанной версии и интерфейсе; needs-update — требуется пересмотр.
+**Compatibility note:** link fetching depends on the Gemini interface. A URL cannot force a model to retrieve or persist an instruction. See [START-HERE.md](START-HERE.md).
 
-Источники: [Gemini models](https://deepmind.google/models/gemini/) · [Model cards](https://deepmind.google/models/model-cards/) · [Gemini API docs](https://ai.google.dev/gemini-api/docs). Дата сверки: 2026-12-06.
+Official references: [Gemini models](https://deepmind.google/models/gemini/) · [Google DeepMind model cards](https://deepmind.google/models/model-cards/) · [Gemini API documentation](https://ai.google.dev/gemini-api/docs).

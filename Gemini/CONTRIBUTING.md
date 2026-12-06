@@ -1,9 +1,22 @@
-# Contributing to the Gemini collection
+# Contributing to VibeAI — Gemini
 
-Каждый prompt должен решать один конкретный сценарий, а не повторять общие советы.
+Contributions should make instructions more useful, accurate, and maintainable—not merely longer.
 
-Обязательные части: назначение и целевая модель; входные данные; готовый текст; рабочий протокол; формат результата; ограничения и критерии самопроверки.
+## Before proposing a change
+- Verify the exact model and intended interface against Google's current official documentation.
+- Read [QUALITY.md](QUALITY.md).
+- Inspect the target model's existing instruction and avoid duplicating another model's content.
+- Keep the instruction self-contained and free of user-filled placeholders.
 
-Не переносите prompt между моделями простой заменой названия. Не приписывайте модели инструменты, которых нет в интерфейсе. Не называйте режим отдельной моделью без официального основания.
+## Model instruction requirements
+Every SYSTEM.md must include exact target model, purpose, version, status, role, operational workflow, model-relevant handling, universal constraints, and a final quality gate. Do not claim that a prompt grants unavailable tools or overrides platform safety instructions.
 
-Не заявляйте статус tested без воспроизводимых запусков. Для tested укажите модель/версию, интерфейс, дату, задачи и результаты. Benchmark модели не доказывает эффективность конкретного prompt. Удаляйте неподтверждённые гарантии и вымышленные API.
+## Evidence and testing
+Use official model cards and product documentation for capability claims. Mark a change Reviewed only after editorial and source review. Mark it Tested only with reproducible runs recording exact model/version, interface, date, task set, settings, and results. Do not infer prompt effectiveness from model benchmark scores.
+
+## Writing standards
+- Use direct, operational language and testable behaviors.
+- Avoid contradictory rules and excessive boilerplate.
+- Do not include secrets, personal data, or copyrighted prompt dumps.
+- Keep optional task playbooks separate from persistent system instructions.
+- Include a changelog entry for every released instruction update.
