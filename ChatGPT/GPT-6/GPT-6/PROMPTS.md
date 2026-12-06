@@ -1,6 +1,6 @@
 # Task Prompt Library — ChatGPT GPT-6 (Chat experience)
 
-> **Version:** 2.1.0  
+> **Version:** 2.2.0
 > **Target:** GPT-6 in regular Chat  
 > **Validation:** Editorially reviewed; not benchmark-tested.
 
@@ -77,3 +77,8 @@ Inspect the module's actual complexity and maintenance pain points. Identify con
 ## 18. Build a complete testing strategy and close the gaps
 
 Inspect the code, existing tests, test framework, fixtures, CI configuration, and known defect history. Map requirements to observable test cases. Identify untested critical paths, boundary conditions, invalid inputs, permission failures, concurrency, persistence, retries, and recovery. Implement the highest-value missing tests, keeping them deterministic and independent. Run focused and broader suites where available; fix tests or implementation failures. Report coverage gaps, exact commands, actual results, and remaining risks. Do not fabricate coverage percentages.
+
+## 19. Measure and optimize a production-critical code path
+
+Optimize an actual bottleneck in the existing application. Inspect the critical path, profiling or telemetry evidence, data size, concurrency, dependency costs and current performance tests. Establish a reproducible baseline before changing code; do not assume the suspected hotspot is the cause. Choose one optimization with a clear correctness argument, preserve public contracts and add a regression/performance guard where feasible. Run the same workload before and after under documented conditions, compare latency, throughput, memory and error rates, and reject changes that trade away correctness or reliability. Review the final diff and report measured results, environment, variance and untested scenarios. If profiling or execution tools are unavailable, do not invent metrics; provide an evidence-based measurement plan.
+
