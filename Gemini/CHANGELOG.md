@@ -2,6 +2,11 @@
 
 ## 2.2.0 — 2026-12-06
 
+- Upgraded all 14 Gemini model instructions with target-specific calibration for reasoning, speed, long-context work, video, audio, live interaction and multimodal implementation.
+- Expanded all model prompt libraries with dedicated engineering and modality-aware workflows.
+- Added platform maintenance guidance and linked the central model registry.
+- Structural validation is automated; no new model-run benchmark claim is made.
+
 - Updated version metadata for all 14 model-specific SYSTEM.md files.
 - Added modality-aware engineering execution or handoff requirements to the six model instructions that did not yet contain a dedicated implementation workflow.
 - Retained and aligned the existing repository-aware execution standards in the eight engineering-focused Gemini instructions.
@@ -28,9 +33,6 @@
 
 - Published the initial Gemini model-specific instruction collection.
 - Added model catalogs, direct raw links, and quality guidance.
-
-
-## 2.2.0 — 2026-12-06
 
 - Updated all model system instructions with additional target-specific execution, evidence, tool-boundary and lifecycle checks.
 - Expanded each model task prompt library with a dedicated workflow.

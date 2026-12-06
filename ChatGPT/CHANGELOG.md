@@ -1,5 +1,12 @@
 # ChatGPT collection changelog
 
+## 2.2.0 — 2026-12-06
+
+- Upgraded all 13 model/experience SYSTEM instructions and PROMPTS libraries to version 2.2.0.
+- Added model- and surface-specific execution checks, engineering implementation, evidence freshness and tool-boundary requirements.
+- Added repository-wide model registry and maintenance policy links.
+- Structural validation is automated; no new model-run benchmark claim is made.
+
 ## 2.1.0 — 2026-12-06
 
 - Expanded the catalog from one GPT-6 Chat experience to 13 model/experience targets across GPT-6 and GPT-5.6 families.
@@ -16,9 +23,6 @@
 - Added initial GPT-6 persistent instruction and practical task workflows.
 - Added model-level README, family index, catalog, start-here navigation, and collection quality notes.
 - Marked the collection as editorially reviewed, not benchmark-tested.
-
-
-## 2.2.0 — 2026-12-06
 
 - Updated all model system instructions with additional target-specific execution, evidence, tool-boundary and lifecycle checks.
 - Expanded each model task prompt library with a dedicated workflow.
