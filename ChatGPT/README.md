@@ -1,25 +1,30 @@
 # ChatGPT — VibeAI
 
-A model-specific library of persistent operating instructions and ready-to-use task workflows for ChatGPT.
+A model-specific library of persistent operating instructions and ready-to-use task workflows for ChatGPT models and experiences.
 
 ## Start here
 
-- [Choose the model and open raw instruction links](START-HERE.md)
+- [Choose a model and open direct instruction links](START-HERE.md)
 - [ChatGPT model catalog](MODELS.md)
 - [Quality guidance](QUALITY.md)
 - [Collection changelog](CHANGELOG.md)
 
-## Directory layout
+## Coverage
 
-The collection follows the same platform → generation/family → exact model hierarchy as the Gemini collection. Each concrete model owns its SYSTEM.md, PROMPTS.md, and README.md.
+VibeAI now covers two model generations:
+- **GPT-6:** regular Chat experience, Sol, Astra, GPT-6.2 Astra/Sol, GPT-6.1 Sol/Terra, GPT-6 Luna, and restricted Rosalind Research.
+- **GPT-5.6:** Sol, Sol Pro, Terra, and Luna, including clearly marked lifecycle notes for models with announced retirement.
 
-## Current coverage
+Every concrete model directory owns SYSTEM.md, PROMPTS.md, and README.md. This mirrors the Gemini directory pattern: platform → generation/family → exact model.
 
-- **GPT-6:** persistent instruction for general reasoning, tool-assisted research, engineering, writing, data analysis, and long-running project work.
-- **15 task prompts:** independent workflows for production engineering, research, auditing, debugging, architecture, data, UX, security, incidents, integrations, and migrations.
+## Implementation-first engineering
 
-## Compatibility and status
+The coding instructions do not stop at generic rules. They require repository inspection, architectural understanding, root-cause analysis, complete cross-layer implementation, automated tests, iterative fixes based on actual output, and final diff review when appropriate tools are available.
 
-Instructions do not install themselves, modify model weights, or grant unavailable capabilities. Use them only through ChatGPT surfaces that support persistent instructions or by including the content in the current conversation.
+## Product-surface accuracy
 
-Version 2.0.0 is editorially reviewed and not benchmark-tested. No measured performance gain is claimed without reproducible comparisons.
+Chat, Work, Codex, and API expose different model selections. Some model names power a product selection without appearing as an independent Chat option; others are limited to Work/Codex, API, or approved research access. See the [model catalog](MODELS.md) and official references there.
+
+## Validation
+
+Version 2.1.0 materials are editorially reviewed, not benchmark-tested. Model-specific guidance is not a model upgrade, a guarantee of tool access, or proof of improved benchmark performance.

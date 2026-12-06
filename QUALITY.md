@@ -1,6 +1,6 @@
 # VibeAI Instruction Quality Standard
 
-**Version:** 2.0.0  
+**Version:** 2.1.0  
 **Applies to:** all platforms, persistent instructions, task prompts, and model catalogs.
 
 ## Product principle
@@ -21,6 +21,23 @@ VibeAI publishes operational guidance that should make model behavior more relia
 10. **Usability:** the deliverable is easy to select, copy, apply, and maintain. Output formats match the task and do not add avoidable ceremony.
 11. **Maintainability:** files carry version, target, purpose, validation status, and corresponding changelog entries.
 12. **No unsupported guarantees:** editorial quality is not presented as measured efficacy. Benchmark claims require reproducible comparative tests.
+
+## Software engineering acceptance standard
+
+Coding instructions must require engineering judgment and concrete delivery, not merely recite best practices.
+
+- **Repository understanding:** inspect project instructions, branch/worktree state, architecture, call sites, contracts, dependencies, configuration, and tests.
+- **Root-cause reasoning:** trace behavior end to end and identify the first meaningful failure. Do not patch symptoms without checking upstream/downstream impact.
+- **Proportionate design:** choose a solution that fits the system's actual requirements and expected scale. Avoid fragile shortcuts and unnecessary overengineering.
+- **Complete integration:** change every required layer—interfaces, domain logic, persistence, configuration, migrations, callers, tests, and documentation—as appropriate.
+- **Correctness and resilience:** consider validation, error paths, data integrity, concurrency, retries, resource lifecycle, compatibility, security, and recovery.
+- **Test strategy:** add tests for normal behavior, meaningful boundaries, invalid input, regressions, and cross-component contracts.
+- **Iterative verification:** run available tests, builds, type checks, and static analysis; inspect failures, fix them, and re-run.
+- **Diff review:** inspect for unrelated edits, secrets, incomplete flows, missing imports, unsafe defaults, and compatibility regressions.
+- **Execution over advice:** when editing tools are available and implementation is requested, modify actual project files rather than returning only a checklist, tutorial, or isolated snippet.
+- **Honest completion:** never claim a patch was applied or tests passed unless confirmed by the environment.
+
+A high-quality engineering instruction must avoid both under-engineering and over-engineering. It should make the model more capable at understanding and changing real systems, not simply more verbose.
 
 ## SYSTEM.md acceptance checklist
 
@@ -58,9 +75,10 @@ Score each dimension from 0 to 4:
 | Robustness | Breaks on ambiguity | Handles common cases | Explicit edge cases and partial failure |
 | Output usability | Unclear deliverable | Basic structure | Directly usable, appropriate format |
 | Safety/privacy | Missing | Generic warning | Clear precedence and boundary handling |
+| Engineering execution | Advice-only | Partial implementation discipline | Complete repository-aware implementation and verification |
 | Maintainability | No metadata | Partial metadata | Versioned, navigable, changelog-linked |
 
-A score is an editorial diagnostic, not empirical proof of improved model performance. Critical dimensions (target fit, evidence integrity, tool integrity, safety) must not score below 3 for a Reviewed release.
+A score is an editorial diagnostic, not empirical proof of improved model performance. Critical dimensions (target fit, evidence integrity, tool integrity, safety, and engineering execution for coding targets) must not score below 3 for a Reviewed release.
 
 ## Validation levels
 
@@ -73,7 +91,7 @@ Do not mark an instruction Tested merely because it was read, simulated, or revi
 
 ## Reproducible evaluation protocol
 
-Compare baseline and VibeAI using identical task inputs, context, model snapshot, interface, tool permissions, and generation settings. Include routine, ambiguous, adversarial, long-context, multimodal, and tool-failure cases appropriate to the target. Score factual correctness, completeness, constraint adherence, calibration, tool-action integrity, format validity, failure recovery, latency, and cost where measurable. Use blind review where possible, preserve test transcripts with sensitive data removed, and report sample size and uncertainty. Publish negative and neutral results as well as improvements.
+Compare baseline and VibeAI using identical task inputs, context, model snapshot, interface, tool permissions, and generation settings. Include routine, ambiguous, adversarial, long-context, multimodal, coding, tool-failure, and recovery tasks appropriate to the target. Score factual correctness, completeness, constraint adherence, calibration, implementation correctness, test quality, tool-action integrity, format validity, failure recovery, latency, and cost where measurable. Use blind review where possible, preserve test transcripts with sensitive data removed, and report sample size and uncertainty. Publish neutral and negative results as well as improvements.
 
 ## Release gate
 

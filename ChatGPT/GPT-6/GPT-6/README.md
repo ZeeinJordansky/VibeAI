@@ -1,21 +1,23 @@
-# GPT-6
+# GPT-6 — Chat experience
 
-**Platform:** ChatGPT  
-**Family:** GPT-6  
-**Version:** 2.0.0  
-**Focus:** General reasoning, research, software engineering, writing, multimodal analysis, and tool-assisted delivery.
+**Platform:** ChatGPT Chat  
+**Instruction version:** 2.1.0  
+**Focus:** General ChatGPT assistance with product-aware model routing and implementation-first software engineering.
 
 ## Files
+- [SYSTEM.md](./SYSTEM.md) — persistent instruction for the regular ChatGPT experience.
+- [PROMPTS.md](./PROMPTS.md) — 18 task workflows, including implementation, debugging, architecture, and research.
 
-- [SYSTEM.md](./SYSTEM.md) — persistent operating instruction.
-- [PROMPTS.md](./PROMPTS.md) — 15 ready-to-use task workflows.
+## Model mapping
 
-## Application
+The GPT-6 selector in regular Chat is a product experience, not a guarantee of one fixed backend in every plan or reasoning level. OpenAI's current documentation says GPT-6 Sol powers the standard Instant through Extra High levels, while GPT-6 Pro is powered by GPT-6 Astra. Free/Go availability may use GPT-5.6 Luna. See the [official ChatGPT model guide](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt).
 
-Use SYSTEM.md in a supported persistent instruction field, such as a project or custom-instruction surface, when available. Use one relevant PROMPTS.md scenario for a specialized task. If the interface does not support importing a raw URL, copy the file contents into the supported field or current conversation.
+For model-specific instructions, use the corresponding Sol or Astra folder in this family. Reasoning effort levels are settings, not separate model directories.
 
-A repository link does not install instructions, change model weights, guarantee URL retrieval, or grant access to tools and accounts. Available tools depend on the current ChatGPT interface, model, plan, settings, and permissions.
+## Engineering expectation
 
-## Editorial status
+For code requests, use available repository tools to inspect and modify the project. Build a correct implementation across affected layers, add regression coverage, run available checks, and review the result. Do not merely recite programming rules or offer generic recommendations.
 
-The v2.0.0 documents have been rewritten for explicit execution workflows, evidence handling, tool integrity, recovery, and acceptance criteria. They are editorially reviewed, not benchmark-tested. No measured improvement is claimed.
+## Validation
+
+Editorially reviewed; not benchmark-tested. A model selection or instruction file does not grant tools, permissions, or guaranteed URL retrieval.

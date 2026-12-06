@@ -1,37 +1,59 @@
 # VibeAI — ChatGPT instruction library
 
-Choose the exact model and use its matching instruction files.
+Select the model or product experience you actually use. The folder tree separates GPT-6 and GPT-5.6 generations and gives each exact model its own SYSTEM.md, PROMPTS.md, and README.md.
 
-| Family | Model | Persistent instruction | Task workflows |
+## GPT-6 family
+
+| Model / experience | Where it applies | SYSTEM | PROMPTS |
 |---|---|---|---|
-| GPT-6 | GPT-6 | [Raw SYSTEM.md](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6/SYSTEM.md) | [Raw PROMPTS.md](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6/PROMPTS.md) |
+| GPT-6 | Regular Chat experience; standard levels use GPT-6 Sol, Pro uses GPT-6 Astra | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6/SYSTEM.md) | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6/PROMPTS.md) |
+| GPT-6 Sol | Regular Chat runtime for Instant–Extra High; Work/Codex availability varies | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6-Sol/SYSTEM.md) | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6-Sol/PROMPTS.md) |
+| GPT-6 Astra | Chat Pro runtime; also Work/Codex where available | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6-Astra/SYSTEM.md) | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6-Astra/PROMPTS.md) |
+| GPT-6.2 Astra | Work/Codex and API; complex coding and professional work | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6.2-Astra/SYSTEM.md) | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6.2-Astra/PROMPTS.md) |
+| GPT-6.2 Sol | Work/Codex and API; balanced multi-step tasks | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6.2-Sol/SYSTEM.md) | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6.2-Sol/PROMPTS.md) |
+| GPT-6.1 Sol | Work/Codex; long-context professional tasks | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6.1-Sol/SYSTEM.md) | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6.1-Sol/PROMPTS.md) |
+| GPT-6.1 Terra | Work/Codex where account/workspace exposes it | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6.1-Terra/SYSTEM.md) | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6.1-Terra/PROMPTS.md) |
+| GPT-6 Luna | Work/Codex fast focused option; access varies | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6-Luna/SYSTEM.md) | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6-Luna/PROMPTS.md) |
+| GPT-6 Rosalind Research | Restricted Work/Codex/API research; not regular Chat | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6-Rosalind-Research/SYSTEM.md) | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6-Rosalind-Research/PROMPTS.md) |
+
+## GPT-5.6 family
+
+| Model | Where it applies | SYSTEM | PROMPTS |
+|---|---|---|---|
+| GPT-5.6 Sol | Legacy Chat and Work/Codex; planned retirement 2026-12-23 | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-5.6/GPT-5.6-Sol/SYSTEM.md) | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-5.6/GPT-5.6-Sol/PROMPTS.md) |
+| GPT-5.6 Sol Pro | Legacy Pro option for demanding tasks | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-5.6/GPT-5.6-Sol-Pro/SYSTEM.md) | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-5.6/GPT-5.6-Sol-Pro/PROMPTS.md) |
+| GPT-5.6 Terra | Legacy Work/Codex; planned retirement 2026-12-23 | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-5.6/GPT-5.6-Terra/SYSTEM.md) | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-5.6/GPT-5.6-Terra/PROMPTS.md) |
+| GPT-5.6 Luna | Fast default for eligible Free/Go; Work/Codex where available | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-5.6/GPT-5.6-Luna/SYSTEM.md) | [Raw](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-5.6/GPT-5.6-Luna/PROMPTS.md) |
+
+## Chat, Work, Codex, and API are not the same surface
+
+Regular Chat uses product selections and may map them to different underlying models depending on reasoning level and plan. Work and Codex expose additional model choices, including the GPT-6.2 series and some legacy or specialized models. API model IDs may be available independently from ChatGPT picker visibility. Check the [official model guide](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt), [Work and Codex guide](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex), and [model release notes](https://help.openai.com/ru-ru/articles/9624314-model-release-notes).
 
 ## Folder structure
 
-```text
+~~~text
 ChatGPT/
-└── GPT-6/
+├── GPT-6/
+│   ├── README.md
+│   ├── GPT-6/
+│   ├── GPT-6-Sol/
+│   ├── GPT-6-Astra/
+│   ├── GPT-6.2-Sol/
+│   ├── GPT-6.2-Astra/
+│   ├── GPT-6.1-Sol/
+│   ├── GPT-6.1-Terra/
+│   ├── GPT-6-Luna/
+│   └── GPT-6-Rosalind-Research/
+└── GPT-5.6/
     ├── README.md
-    └── GPT-6/
-        ├── README.md
-        ├── SYSTEM.md
-        └── PROMPTS.md
-```
+    ├── GPT-5.6-Sol/
+    ├── GPT-5.6-Sol-Pro/
+    ├── GPT-5.6-Terra/
+    └── GPT-5.6-Luna/
+~~~
 
-This mirrors the Gemini hierarchy: platform → generation/family → exact model.
+## How to apply
 
-## Which file should I use?
+Use SYSTEM.md in a supported persistent instruction field or project-instruction surface. Use one relevant PROMPTS.md scenario for an individual task. A raw URL is a pointer, not an instruction installation mechanism; if URL reading is unsupported, copy the file contents into the supported field or conversation.
 
-- **SYSTEM.md** — persistent operating guidance for the model. Use it in a supported project or custom-instruction field.
-- **PROMPTS.md** — independent task workflows. Choose one scenario for a specific job; do not stack unrelated prompts.
-- **README.md** — the model's scope, files, compatibility notes, and validation status.
-
-## Applying instructions
-
-A raw URL is a reference, not an instruction installation mechanism. It does not change model weights, guarantee URL retrieval, or grant access to tools, files, memory, or accounts. If ChatGPT cannot retrieve the URL, copy the file contents into the supported instruction field or current conversation.
-
-Tool availability depends on the active ChatGPT interface, model, plan, settings, and permissions. A prompt must never be treated as proof that a tool exists. Verify actual tool results before claiming an external action succeeded.
-
-## Validation
-
-The collection is editorially reviewed for clarity, model fit, evidence integrity, tool boundaries, failure handling, and maintainability. It has not been benchmark-tested. See the [VibeAI quality standard](../QUALITY.md) and [ChatGPT changelog](CHANGELOG.md).
+An instruction cannot grant tools, permissions, repository access, memory, or a particular model entitlement. For coding tasks, use a model/surface with the necessary repository and execution tools; the instruction directs the model to implement and verify rather than merely advise when such tools are available.
