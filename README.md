@@ -1,62 +1,59 @@
 # VibeAI
 
 <p align="center">
-  <strong>Model-specific instructions for better AI work.</strong><br />
-  <sub>One model. One carefully engineered operating instruction. No generic prompt swaps.</sub>
+  <strong>Model-specific instructions and task workflows for AI systems.</strong><br />
+  <sub>One target model. A deliberate operating method. Practical prompts designed for real tasks.</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ZeeinJordansky/VibeAI">Repository</a> ·
-  <a href="Gemini/START-HERE.md">Gemini collection</a> ·
-  <a href="ChatGPT/START-HERE.md">ChatGPT collection</a> ·
+  <a href="Gemini/START-HERE.md">Google Gemini</a> ·
+  <a href="ChatGPT/START-HERE.md">ChatGPT</a> ·
   <a href="Readme-Russian.md">Русский README</a> ·
+  <a href="QUALITY.md">Quality standard</a> ·
   <a href="https://github.com/ZeeinJordansky/VibeAI/issues">Issues</a> ·
   <a href="LICENSE">MIT License</a>
 </p>
 
----
-
 ## What is VibeAI?
 
-VibeAI is a curated, versioned library of persistent AI instructions and practical workflows. It is organized by platform and exact model. Each instruction is designed to improve how a model interprets requests, uses available tools, handles evidence, completes work, and verifies results.
+VibeAI is a curated, versioned library of persistent AI operating instructions and task-specific prompts. It is organized by platform, model family, and exact target model. Each model directory contains its own SYSTEM.md, PROMPTS.md, and README.md.
 
-**Core rule:** model-specific instructions are authored for the target model—not copied across a family with the model name changed.
+**Core principle:** model-specific instructions must define a meaningful workflow for the target—not merely reuse generic text with a different model name.
 
-## Start here
+## Collections
 
 ### Google Gemini
-- **[Choose a Gemini model](Gemini/START-HERE.md)**
-- [Gemini model catalog](Gemini/MODELS.md)
-- [Gemini quality standard](Gemini/QUALITY.md)
+- [Gemini model catalog and direct links](Gemini/START-HERE.md)
+- [Gemini 3](Gemini/Gemini-3/README.md)
+- [Gemini 4](Gemini/Gemini-4/README.md)
 
 ### ChatGPT
-- **[Choose a ChatGPT instruction](ChatGPT/START-HERE.md)**
-- [GPT-6 operating instruction](ChatGPT/GPT-6/SYSTEM.md)
-- [GPT-6 practical prompt library](ChatGPT/GPT-6/PROMPTS.md)
+- [ChatGPT model catalog and direct links](ChatGPT/START-HERE.md)
+- [GPT-6 family](ChatGPT/GPT-6/README.md)
+- [GPT-6 operating instruction](ChatGPT/GPT-6/GPT-6/SYSTEM.md)
+- [GPT-6 task prompt library](ChatGPT/GPT-6/GPT-6/PROMPTS.md)
 
 ### Русский язык
-- **[Читать README на русском](Readme-Russian.md)**
+- [Прочитать README на русском](Readme-Russian.md)
 
 ## How to use
 
-1. Select the exact platform and model.
-2. Open the corresponding SYSTEM.md for persistent behavior, or PROMPTS.md for a specific task.
-3. If the interface supports reading external URLs, provide the raw file link. Otherwise, copy the content into the platform's supported instruction field or use it directly in a conversation.
-4. For persistent behavior, configure the instruction in the platform's supported system-instruction or custom-assistant feature.
+1. Select the platform and exact model.
+2. Use SYSTEM.md for persistent operating guidance, or choose one relevant scenario from PROMPTS.md for a single task.
+3. If the interface supports reading external URLs, provide the raw file link. Otherwise copy the content into a supported instruction field or the current conversation.
+4. For persistence across chats, use the platform's supported project or custom-instruction feature.
 
-A URL alone cannot force an external AI to fetch content. URL access depends on the product interface, settings, and permissions. VibeAI instructions cannot grant tools or capabilities the model does not have.
+A URL does not install an instruction, change model weights, or guarantee that a model will fetch the file. Tool access and persistence depend on the selected product surface, settings, account permissions, and available integrations. VibeAI cannot grant missing capabilities.
 
-## Quality over volume
+## Quality and validation
 
-VibeAI distinguishes editorial review from empirical testing. We do not claim benchmark gains without reproducible comparisons. Every instruction should be self-contained, model-aware, evidence-conscious, safe, and maintainable.
+VibeAI separates editorial review from empirical testing. The current v2.0.0 instruction updates are editorially reviewed; they are not benchmark-certified. No measured performance improvement is claimed without reproducible baseline comparisons.
 
-## Project status
-
-The Gemini and ChatGPT collections are maintained independently. Each file states its scope and validation status. Editorial review is not the same as benchmark certification.
+See the [VibeAI quality standard](QUALITY.md) for acceptance criteria and testing protocol.
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) and the relevant platform quality guidance before proposing changes.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and the project quality standard before changing an instruction. Preserve the platform → family → model directory structure.
 
 ## License
 
