@@ -1,18 +1,37 @@
 # Contributing to VibeAI
 
-VibeAI is a quality-first, model-specific instruction library. Contributions are welcome when they improve correctness, usefulness, maintainability, or coverage.
+VibeAI is a quality-first, model-specific instruction library. Contributions must improve a real workflow and remain accurate for the named target.
+
+## Repository structure
+
+Preserve the hierarchy used by both platform collections:
+
+```text
+<Platform>/
+└── <Generation-or-family>/
+    └── <Exact-model>/
+        ├── README.md
+        ├── SYSTEM.md
+        └── PROMPTS.md
+```
+
+Optional focused task playbooks may live below the concrete model directory in a named prompts/ folder. Do not place one model's instruction at the family root or mix instructions for different targets in a shared model directory.
 
 ## Principles
-- Target one exact model or clearly defined model family.
+
+- Target one exact model or a clearly defined family.
 - Never create generic instructions by changing model names.
-- Keep persistent system instructions self-contained and free of required user placeholders.
-- Separate system instructions from optional task playbooks.
-- Verify capability claims against official documentation.
+- Keep SYSTEM.md self-contained and free of required user placeholders.
+- Keep task workflows in PROMPTS.md or a clearly named focused playbook.
+- Verify capability claims against current official documentation.
+- Treat editorial review and model-run testing as separate validation levels.
 - Never claim testing or benchmark improvements without reproducible evidence.
 - Do not add secrets, private data, or unsafe instructions.
 
 ## Required change description
-Include target platform/model, problem being solved, expected behavior, official references, validation performed, and known limitations. Keep changes focused and update the relevant changelog.
+
+Include the target platform/model, problem being solved, expected behavior, official references where relevant, validation performed, and known limitations. Keep changes focused, update model metadata, and add an entry to the relevant platform changelog.
 
 ## Review
-Changes are evaluated against model fit, clarity, execution quality, factual reliability, tool integrity, safety, and maintainability. See the platform quality standard for its detailed rubric.
+
+Changes are evaluated against target fit, clarity, execution quality, factual reliability, tool integrity, failure handling, safety, and maintainability. Follow the repository-wide [quality standard](QUALITY.md) and the platform notes.

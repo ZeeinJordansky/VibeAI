@@ -1,12 +1,10 @@
-# ChatGPT — VibeAI instruction library
+# VibeAI — ChatGPT instruction library
 
-Model-specific operating instructions and task workflows for ChatGPT.
+Choose the exact model and use its matching instruction files.
 
-## Model catalog
-
-| Family | Model | Persistent instruction | Task prompts |
+| Family | Model | Persistent instruction | Task workflows |
 |---|---|---|---|
-| GPT-6 | GPT-6 | [SYSTEM.md](GPT-6/GPT-6/SYSTEM.md) | [PROMPTS.md](GPT-6/GPT-6/PROMPTS.md) |
+| GPT-6 | GPT-6 | [Raw SYSTEM.md](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6/SYSTEM.md) | [Raw PROMPTS.md](https://raw.githubusercontent.com/ZeeinJordansky/VibeAI/main/ChatGPT/GPT-6/GPT-6/PROMPTS.md) |
 
 ## Folder structure
 
@@ -20,20 +18,20 @@ ChatGPT/
         └── PROMPTS.md
 ```
 
-This follows the same platform → generation/family → model structure as the Gemini collection.
+This mirrors the Gemini hierarchy: platform → generation/family → exact model.
 
 ## Which file should I use?
 
-- **SYSTEM.md** defines persistent operating behavior across task types.
-- **PROMPTS.md** contains complete task-specific workflows. Select one prompt; do not stack unrelated scenarios.
-- **README.md** explains the model's intended focus and how to apply the files.
+- **SYSTEM.md** — persistent operating guidance for the model. Use it in a supported project or custom-instruction field.
+- **PROMPTS.md** — independent task workflows. Choose one scenario for a specific job; do not stack unrelated prompts.
+- **README.md** — the model's scope, files, compatibility notes, and validation status.
 
 ## Applying instructions
 
-Use SYSTEM.md in a supported persistent instruction field, such as a project or custom-instruction surface. For an individual task, use the relevant prompt from PROMPTS.md. A raw URL is a reference, not an instruction installation mechanism. If ChatGPT cannot read the linked file, copy its contents into the supported field or current conversation.
+A raw URL is a reference, not an instruction installation mechanism. It does not change model weights, guarantee URL retrieval, or grant access to tools, files, memory, or accounts. If ChatGPT cannot retrieve the URL, copy the file contents into the supported instruction field or current conversation.
 
-Instructions cannot grant browsing, code execution, memory, file access, connected apps, account permissions, or external-action authority. Use only tools available and authorized in the current interface. Verify tool results before claiming completion.
+Tool availability depends on the active ChatGPT interface, model, plan, settings, and permissions. A prompt must never be treated as proof that a tool exists. Verify actual tool results before claiming an external action succeeded.
 
 ## Validation
 
-The collection is editorially reviewed for clarity, model fit, evidence integrity, failure handling, and maintainability. It is not benchmark-tested. See the [project quality standard](../QUALITY.md).
+The collection is editorially reviewed for clarity, model fit, evidence integrity, tool boundaries, failure handling, and maintainability. It has not been benchmark-tested. See the [VibeAI quality standard](../QUALITY.md) and [ChatGPT changelog](CHANGELOG.md).

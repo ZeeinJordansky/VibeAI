@@ -1,39 +1,25 @@
-# ChatGPT — VibeAI instruction library
+# ChatGPT — VibeAI
 
-Model-specific operating instructions and task workflows for ChatGPT.
+A model-specific library of persistent operating instructions and ready-to-use task workflows for ChatGPT.
 
-## Model catalog
+## Start here
 
-| Family | Model | Persistent instruction | Task prompts |
-|---|---|---|---|
-| GPT-6 | GPT-6 | [SYSTEM.md](GPT-6/GPT-6/SYSTEM.md) | [PROMPTS.md](GPT-6/GPT-6/PROMPTS.md) |
+- [Choose the model and open raw instruction links](START-HERE.md)
+- [ChatGPT model catalog](MODELS.md)
+- [Quality guidance](QUALITY.md)
+- [Collection changelog](CHANGELOG.md)
 
-## Folder structure
+## Directory layout
 
-```text
-ChatGPT/
-└── GPT-6/
-    ├── README.md
-    └── GPT-6/
-        ├── README.md
-        ├── SYSTEM.md
-        └── PROMPTS.md
-```
+The collection follows the same platform → generation/family → exact model hierarchy as the Gemini collection. Each concrete model owns its SYSTEM.md, PROMPTS.md, and README.md.
 
-This follows the same platform → generation/family → model structure as the Gemini collection.
+## Current coverage
 
-## Which file should I use?
+- **GPT-6:** persistent instruction for general reasoning, tool-assisted research, engineering, writing, data analysis, and long-running project work.
+- **15 task prompts:** independent workflows for production engineering, research, auditing, debugging, architecture, data, UX, security, incidents, integrations, and migrations.
 
-- **SYSTEM.md** defines persistent operating behavior across task types.
-- **PROMPTS.md** contains complete task-specific workflows. Select one prompt; do not stack unrelated scenarios.
-- **README.md** explains the model's intended focus and how to apply the files.
+## Compatibility and status
 
-## Applying instructions
+Instructions do not install themselves, modify model weights, or grant unavailable capabilities. Use them only through ChatGPT surfaces that support persistent instructions or by including the content in the current conversation.
 
-Use SYSTEM.md in a supported persistent instruction field, such as a project or custom-instruction surface. For an individual task, use the relevant prompt from PROMPTS.md. A raw URL is a reference, not an instruction installation mechanism. If ChatGPT cannot read the linked file, copy its contents into the supported field or current conversation.
-
-Instructions cannot grant browsing, code execution, memory, file access, connected apps, account permissions, or external-action authority. Use only tools available and authorized in the current interface. Verify tool results before claiming completion.
-
-## Validation
-
-The collection is editorially reviewed for clarity, model fit, evidence integrity, failure handling, and maintainability. It is not benchmark-tested. See the [project quality standard](../QUALITY.md).
+Version 2.0.0 is editorially reviewed and not benchmark-tested. No measured performance gain is claimed without reproducible comparisons.
