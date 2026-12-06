@@ -1,10 +1,20 @@
 # Gemini 4 Argon
 
-**Назначение:** сложные инженерные, исследовательские и аналитические задачи.
+**Family:** Gemini 4  
+**Version:** 2.0.0  
+**Focus:** Principal-level engineering, high-consequence research, release assurance, enterprise systems, and defensive security
 
-- [SYSTEM.md](SYSTEM.md) — уникальная системная инструкция Argon.
-- [prompts/engineering-review.md](prompts/engineering-review.md) — глубокая инженерная проверка решения.
+## Files
 
-Фокус: точность, проверка предположений, техническая глубина, анализ рисков и обоснованные выводы.
+- [SYSTEM.md](./SYSTEM.md) — persistent operating instruction.
+- [PROMPTS.md](./PROMPTS.md) — three ready-to-use task workflows.
 
-Статус: draft; модельные тесты не заявлены. Источник: [Google DeepMind model cards](https://deepmind.google/models/model-cards/).
+## How to use
+
+Use SYSTEM.md as persistent guidance only where the Gemini interface provides a supported instruction field. For a specific task, select one scenario from PROMPTS.md and send it with the relevant request and materials in the conversation.
+
+A raw URL is only a reference. It does not install a system instruction or guarantee that the current Gemini interface will fetch the file. When URL reading is unavailable, copy the file contents into the supported instruction field or current conversation.
+
+## Editorial status
+
+The v2.0.0 materials have been rewritten for task specificity, operational clarity, evidence integrity, failure handling, and result verification. They have not been benchmark-tested on live model runs; no measured performance gain is claimed.

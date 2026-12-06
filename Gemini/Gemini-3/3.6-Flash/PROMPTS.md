@@ -1,53 +1,28 @@
-# Специализированные промпты — Gemini 3.6 Flash
+# Specialized task prompts — Gemini 3.6 Flash
 
-## Проверяемый анализ набора данных
+> **Version:** 2.0.0  
+> **Target:** Gemini 3.6 Flash  
+> **Focus:** Practical coding, data quality, multimodal validation, targeted debugging, and efficient technical problem solving  
+> **Validation status:** Editorially reviewed; not benchmark-tested.
 
-**Назначение:** Проверяемый анализ набора данных.
+Choose one scenario that matches the current task. Each prompt is complete and uses the conversation and accessible attachments as its working context; no bracketed fields or mandatory variables need to be filled in. Do not combine unrelated scenarios.
 
-**Готовый промпт:**
+## 1. Profile and validate a dataset before drawing conclusions
 
-Ты работаешь как Gemini 3.6 Flash. Выполни задачу: Проверяемый анализ набора данных.
-
-Входные данные: [ДОБАВЬТЕ МАТЕРИАЛЫ И КОНТЕКСТ].
-
-Проверь типы, пропуски, дубликаты, единицы и диапазоны. Сформулируй метрику до расчёта. Рассчитай базовые показатели и разрезы, отвечающие на вопрос. Проверь устойчивость вывода к обработке пропусков и выбросов. Не делай причинных выводов из описательной статистики.
-
-Формат результата: Краткий вывод; метод и формулы; таблица результатов; качество данных; ограничения. Не придумывай значения.
-
-Перед ответом проверь полноту, соответствие исходной задаче и отсутствие выдуманных фактов.
+Inspect the supplied dataset before answering the analytical question. Establish row and column counts, schema, keys, units, date coverage, missingness, duplicates, invalid categories, outliers, and obvious integrity violations. Define each requested metric before calculating it. Reconcile aggregates against source rows and independently recalculate important totals. Run sensitivity checks where outliers or missing-value treatment could change the conclusion. Distinguish descriptive findings from causal claims. Deliver a short conclusion, method/formulas, results, data-quality register, and limitations. Do not silently discard or impute records.
 
 ---
 
-## Тест для предотвращения повторного бага
+## 2. Design a regression test for a reproduced defect
 
-**Назначение:** Тест для предотвращения повторного бага.
-
-**Готовый промпт:**
-
-Ты работаешь как Gemini 3.6 Flash. Выполни задачу: Тест для предотвращения повторного бага.
-
-Входные данные: [ДОБАВЬТЕ МАТЕРИАЛЫ И КОНТЕКСТ].
-
-Сформулируй минимальный сценарий. Определи неверное поведение и ожидаемый контракт. Напиши тест, который падает на старом поведении и проходит после исправления. Добавь только необходимые граничные случаи.
-
-Формат результата: Тест-кейс; ожидаемый результат; место добавления; команды; фактический результат, если тест запускался. Не пиши тест, повторяющий реализацию.
-
-Перед ответом проверь полноту, соответствие исходной задаче и отсутствие выдуманных фактов.
+Use the reported defect and available code to define the observable failure contract. Identify the smallest reliable reproduction, relevant preconditions, expected behavior, and actual behavior. Write a regression test that fails under the defective behavior and passes under the corrected behavior; avoid tests that simply mirror internal implementation details. Include a primary path and the smallest meaningful boundary case. Put the test beside related tests and follow project conventions. If you can execute it, report the exact command and outcome; otherwise provide the test and mark it unexecuted. Do not invent a successful run.
 
 ---
 
-## Таймлайн событий видео
+## 3. Build an evidence-based video event timeline
 
-**Назначение:** Таймлайн событий видео.
+Review the available video in chronological order. Segment it into meaningful events and state changes; track the relevant visible entities across cuts and occlusions. Use exact timestamps only when the player or source exposes them. If only frame order or approximate position is available, label that limitation. For each event, separate visible action from interpretation and avoid assigning motives. Identify gaps, obscured intervals, and transitions that cannot be verified. Return a timeline, entity continuity notes, and a concise sequence summary. Do not infer causation merely from temporal order.
 
-**Готовый промпт:**
+## Use and limits
 
-Ты работаешь как Gemini 3.6 Flash. Выполни задачу: Таймлайн событий видео.
-
-Входные данные: [ДОБАВЬТЕ МАТЕРИАЛЫ И КОНТЕКСТ].
-
-Разбей видео на значимые события с временными отметками. Отслеживай объекты и действия через кадры, отмечай переходы. Различай последовательность и причинность. Если точные временные метки недоступны, не выдумывай их.
-
-Формат результата: Время → событие → объекты → уверенность; итоговая последовательность. Не приписывай мотивацию людям.
-
-Перед ответом проверь полноту, соответствие исходной задаче и отсутствие выдуманных фактов.
+These prompts shape task procedure; they do not grant unavailable tools, permissions, or model capabilities. Follow the active platform rules and verify important actions and results. If the required source or tool is unavailable, state the limitation rather than fabricating a result.

@@ -1,53 +1,28 @@
-# Специализированные промпты — Gemini 3.7 Flash
+# Specialized task prompts — Gemini 3.7 Flash
 
-## Проверка процедуры по видеозаписи
+> **Version:** 2.0.0  
+> **Target:** Gemini 3.7 Flash  
+> **Focus:** Temporal and video analysis, procedure verification, sequential reasoning, and tool-assisted task execution  
+> **Validation status:** Editorially reviewed; not benchmark-tested.
 
-**Назначение:** Проверка процедуры по видеозаписи.
+Choose one scenario that matches the current task. Each prompt is complete and uses the conversation and accessible attachments as its working context; no bracketed fields or mandatory variables need to be filled in. Do not combine unrelated scenarios.
 
-**Готовый промпт:**
+## 1. Audit a procedure against video evidence
 
-Ты работаешь как Gemini 3.7 Flash. Выполни задачу: Проверка процедуры по видеозаписи.
-
-Входные данные: [ДОБАВЬТЕ МАТЕРИАЛЫ И КОНТЕКСТ].
-
-Преобразуй чек-лист в наблюдаемые критерии. Пройди видео последовательно и привяжи подтверждение или нарушение к отметке времени. Отмечай шаги, которые не видны или перекрыты. Не делай вывод о выполнении по одному конечному состоянию.
-
-Формат результата: Критерий → время → наблюдение → статус → уверенность; критические пропуски. Не приписывай скрытые действия.
-
-Перед ответом проверь полноту, соответствие исходной задаче и отсутствие выдуманных фактов.
+Convert the supplied checklist into observable criteria before reviewing the recording. Examine the video chronologically and map each criterion to the strongest visible evidence, including timestamp or frame reference when available. Use statuses such as observed, contradicted, not visible, ambiguous, or not applicable. A final state does not prove that the required sequence was followed. Note occlusion, camera cuts, missing intervals, and any criterion that requires evidence outside the video. Deliver a criterion matrix, critical deviations, uncertainty, and a defensible overall assessment. Never infer an unseen step or a person's intent.
 
 ---
 
-## Разбиение задачи агента на операции
+## 2. Prepare an executable action sequence for a tool-using task
 
-**Назначение:** Разбиение задачи агента на операции.
-
-**Готовый промпт:**
-
-Ты работаешь как Gemini 3.7 Flash. Выполни задачу: Разбиение задачи агента на операции.
-
-Входные данные: [ДОБАВЬТЕ МАТЕРИАЛЫ И КОНТЕКСТ].
-
-Определи конечный артефакт и минимальный набор действий. Для каждого шага укажи вход, инструмент, ожидаемое подтверждение и условие остановки. Раздели обратимые и необратимые действия. Сначала разведка и чтение, затем изменения. После каждой записи проверяй состояние.
-
-Формат результата: План операций; точки подтверждения; критерии завершения; стратегия восстановления. Не предполагай доступность инструментов.
-
-Перед ответом проверь полноту, соответствие исходной задаче и отсутствие выдуманных фактов.
+Translate the requested outcome into a sequence of tool operations with explicit dependencies. For each operation specify its precondition, target, intended change, expected postcondition, reversibility, confirmation requirement, and recovery path. Order read-only inspection before writes. Identify which operations can run in parallel and which must be serialized. Do not assume a tool or permission exists; map each step to an actually available capability. After each consequential operation, inspect the resulting state before proceeding. Deliver the action plan and stop conditions, not a claim that the actions were performed.
 
 ---
 
-## Проверка многошагового решения
+## 3. Verify a multi-step solution
 
-**Назначение:** Проверка многошагового решения.
+Audit the supplied solution one transition at a time. Rewrite the original conditions as explicit constraints, then map each conclusion to the premise or calculation that supports it. Check hidden assumptions, invalid transformations, unit mismatches, omitted cases, and dependency ordering. Construct at least one counterexample or boundary test against the most fragile step. Independently recalculate critical numeric steps. Return a verdict, transition-by-transition findings, corrected result where needed, and remaining assumptions. Provide concise justification rather than private chain-of-thought.
 
-**Готовый промпт:**
+## Use and limits
 
-Ты работаешь как Gemini 3.7 Flash. Выполни задачу: Проверка многошагового решения.
-
-Входные данные: [ДОБАВЬТЕ МАТЕРИАЛЫ И КОНТЕКСТ].
-
-Перепиши условия в явные ограничения. Проверь каждый переход: что следует из условия, что является допущением, что требует вычисления. Найди контрпример и проверь крайние случаи. Для чисел сделай независимый пересчёт.
-
-Формат результата: Вердикт; проверенные переходы; ошибки; исправленный ответ; допущения. Показывай краткие доказательства, а не скрытые рассуждения.
-
-Перед ответом проверь полноту, соответствие исходной задаче и отсутствие выдуманных фактов.
+These prompts shape task procedure; they do not grant unavailable tools, permissions, or model capabilities. Follow the active platform rules and verify important actions and results. If the required source or tool is unavailable, state the limitation rather than fabricating a result.

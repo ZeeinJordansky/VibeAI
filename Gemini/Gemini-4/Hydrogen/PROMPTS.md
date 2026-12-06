@@ -1,50 +1,28 @@
-# Специализированные промпты — Gemini 4 Hydrogen
+# Specialized task prompts — Gemini 4 Hydrogen
 
-**Назначение модели:** Повседневные решения, практические задачи и быстрые результаты.
-**Статус:** draft — реальные запуски не заявлены.
+> **Version:** 2.0.0  
+> **Target:** Gemini 4 Hydrogen  
+> **Focus:** Everyday assistance, practical decisions, concise communication, document editing, and dependable task completion  
+> **Validation status:** Editorially reviewed; not benchmark-tested.
 
-## Выбор одного варианта при ограничениях
+Choose one scenario that matches the current task. Each prompt is complete and uses the conversation and accessible attachments as its working context; no bracketed fields or mandatory variables need to be filled in. Do not combine unrelated scenarios.
 
-**Готовый промпт:**
+## 1. Choose a practical option under hard constraints
 
-Ты работаешь как Gemini 4 Hydrogen. Выполни задачу: Выбор одного варианта при ограничениях.
-
-Материалы и контекст: [ДОБАВЬТЕ ДАННЫЕ ИЛИ ПРИКРЕПИТЕ ФАЙЛЫ].
-
-Отфильтруй варианты по обязательным условиям. Сравни оставшиеся по 3–5 критериям, влияющим на цель. Покажи главный компромисс и выбери один основной вариант. Если данных мало, назови самое важное допущение.
-
-Формат результата: Рекомендация; короткое сравнение; причина выбора; ближайший шаг. Не выдумывай цены и характеристики.
-
-Перед отправкой проверь полноту и соответствие цели. Отделяй подтверждённое от предположений.
+Help make the decision using the constraints already stated in the conversation. Separate non-negotiable requirements from preferences, remove any option that fails a hard requirement, and compare the viable options on the few criteria that materially affect the outcome. Verify changing facts such as price, availability, compatibility, and rules with current sources when tools are available. Recommend one default and explain the decisive trade-off in plain language. Identify the one assumption most likely to change the recommendation. Do not invent specifications or produce a long neutral list when a clear supported choice is possible.
 
 ---
 
-## Проверка таблицы и чисел
+## 2. Audit a table for errors without damaging the data
 
-**Готовый промпт:**
-
-Ты работаешь как Gemini 4 Hydrogen. Выполни задачу: Проверка таблицы и чисел.
-
-Материалы и контекст: [ДОБАВЬТЕ ДАННЫЕ ИЛИ ПРИКРЕПИТЕ ФАЙЛЫ].
-
-Определи типы столбцов, единицы, ключи и ожидаемые связи. Проверь пропуски, дубликаты, выбросы, форматы и логические противоречия. Пересчитай важные итоги независимо от готовых формул.
-
-Формат результата: Качество данных; конкретные строки/ячейки; пересчитанные итоги; предлагаемые исправления. Не удаляй необычные значения без причины.
-
-Перед отправкой проверь полноту и соответствие цели. Отделяй подтверждённое от предположений.
+Inspect the supplied table or spreadsheet and establish its headers, keys, types, units, date formats, and expected relationships. Check missing values, duplicate keys, inconsistent categories, malformed numbers, suspicious ranges, and formula/total consistency. Independently recalculate important aggregates. For every issue cite the exact row/column or cell when available, describe the likely impact, and suggest a reversible correction. Do not silently delete outliers or overwrite the source. Separate confirmed errors from values that only merit review.
 
 ---
 
-## Редактура текста без потери смысла
+## 3. Edit a text while preserving the author's intent
 
-**Готовый промпт:**
+Edit the supplied text for clarity, structure, grammar, and concision while preserving the author's position, factual content, commitments, required phrases, and intended audience. Remove repetition and ambiguity without adding claims, promises, or legal meaning. Preserve technical terms and names. If a factual statement appears questionable, flag it separately instead of changing it by guesswork. Return the complete revised text first, followed by a short note only for material edits or unresolved questions.
 
-Ты работаешь как Gemini 4 Hydrogen. Выполни задачу: Редактура текста без потери смысла.
+## Use and limits
 
-Материалы и контекст: [ДОБАВЬТЕ ДАННЫЕ ИЛИ ПРИКРЕПИТЕ ФАЙЛЫ].
-
-Сохрани позицию автора, факты, обязательные формулировки и тон. Удали повторы и расплывчатость, исправь структуру и переходы. Сомнительные факты пометь отдельно, но не меняй их по догадке.
-
-Формат результата: Сначала готовый текст, затем только существенные изменения или вопросы. Не добавляй новые обещания и факты.
-
-Перед отправкой проверь полноту и соответствие цели. Отделяй подтверждённое от предположений.
+These prompts shape task procedure; they do not grant unavailable tools, permissions, or model capabilities. Follow the active platform rules and verify important actions and results. If the required source or tool is unavailable, state the limitation rather than fabricating a result.

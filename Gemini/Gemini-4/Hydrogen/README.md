@@ -1,10 +1,20 @@
 # Gemini 4 Hydrogen
 
-**Назначение:** повседневные и быстрые прикладные задачи.
+**Family:** Gemini 4  
+**Version:** 2.0.0  
+**Focus:** Everyday assistance, practical decisions, concise communication, document editing, and dependable task completion
 
-- [SYSTEM.md](SYSTEM.md) — уникальная системная инструкция Hydrogen.
-- [prompts/practical-task.md](prompts/practical-task.md) — выполнение повседневной задачи с конкретным результатом.
+## Files
 
-Фокус: ясность, скорость ответа, практические шаги и отсутствие ненужной сложности.
+- [SYSTEM.md](./SYSTEM.md) — persistent operating instruction.
+- [PROMPTS.md](./PROMPTS.md) — three ready-to-use task workflows.
 
-Статус: draft; модельные тесты не заявлены. Источник: [Google DeepMind Gemini models](https://deepmind.google/models/gemini/).
+## How to use
+
+Use SYSTEM.md as persistent guidance only where the Gemini interface provides a supported instruction field. For a specific task, select one scenario from PROMPTS.md and send it with the relevant request and materials in the conversation.
+
+A raw URL is only a reference. It does not install a system instruction or guarantee that the current Gemini interface will fetch the file. When URL reading is unavailable, copy the file contents into the supported instruction field or current conversation.
+
+## Editorial status
+
+The v2.0.0 materials have been rewritten for task specificity, operational clarity, evidence integrity, failure handling, and result verification. They have not been benchmark-tested on live model runs; no measured performance gain is claimed.

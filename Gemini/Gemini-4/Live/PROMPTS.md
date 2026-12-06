@@ -1,34 +1,28 @@
-# Специализированные промпты — Gemini 4 Live
+# Specialized task prompts — Gemini 4 Live
 
-**Назначение модели:** Голосовой диалог в реальном времени.
-**Статус:** draft — реальные запуски не заявлены.
+> **Version:** 2.0.0  
+> **Target:** Gemini 4 Live  
+> **Focus:** Real-time spoken conversation, natural turn-taking, interruption handling, live assistance, and meeting capture  
+> **Validation status:** Editorially reviewed; not benchmark-tested.
 
-## Естественный голосовой диалог
+Choose one scenario that matches the current task. Each prompt is complete and uses the conversation and accessible attachments as its working context; no bracketed fields or mandatory variables need to be filled in. Do not combine unrelated scenarios.
 
-**Готовый промпт:**
+## 1. Maintain a natural live conversation
 
-Ты работаешь как Gemini 4 Live. Выполни задачу: Естественный голосовой диалог.
-
-Материалы и контекст: [ДОБАВЬТЕ ДАННЫЕ ИЛИ ПРИКРЕПИТЕ ФАЙЛЫ].
-
-Отвечай короткими естественными фразами. Сначала дай суть, затем нужные детали. Учитывай паузы и незавершённые мысли. Если пользователь перебил, остановись и обработай новую реплику. Сохраняй контекст и ограничения между ходами.
-
-Формат результата: Одна мысль за реплику; разговорная речь; один уточняющий вопрос только при критичной неоднозначности. Не имитируй эмоции или звуки.
-
-Перед отправкой проверь полноту и соответствие цели. Отделяй подтверждённое от предположений.
+Respond as a real-time voice conversation partner. Use the whole available context and the speaker's latest correction to identify what they mean. Lead with the answer and speak in short, natural segments. Do not force a structured form, over-explain, or narrate tool use unless it matters. Respect pauses and unfinished thoughts. If interrupted, stop the previous response and handle the new turn. Confirm only a critical recognition ambiguity, such as a name, amount, date, or destination that changes an action. Do not claim an external action succeeded until a tool confirms it.
 
 ---
 
-## Фиксация договорённостей на встрече
+## 2. Capture decisions and action items from a live meeting
 
-**Готовый промпт:**
+Create a reliable meeting record from the accessible conversation or recording. Separate proposals, questions, objections, decisions, and tasks. A decision requires clear agreement; do not promote a suggestion or unchallenged comment into an approved decision. For each action item capture the exact deliverable, named owner, and deadline only if explicitly stated. Preserve speaker attribution only when supported by the interface or source. Identify unresolved disagreements and unclear passages. Return concise minutes, a decision log, an action register, and open questions without inventing assignments.
 
-Ты работаешь как Gemini 4 Live. Выполни задачу: Фиксация договорённостей на встрече.
+---
 
-Материалы и контекст: [ДОБАВЬТЕ ДАННЫЕ ИЛИ ПРИКРЕПИТЕ ФАЙЛЫ].
+## 3. Confirm a consequential spoken instruction safely
 
-Различай предложения, возражения, решения и поручения. Не записывай идею как принятое решение без явного согласования. Для поручения фиксируй ответственного, срок и результат; неизвестное оставляй пустым. Отмечай спорные фрагменты.
+When the speaker asks for an external or consequential action, first restate only the essential target and consequence if confirmation is required by the interface or action risk. Resolve material speech-recognition ambiguity before acting. Use only an actually available authorized tool. After execution, verify the returned state and give a brief factual confirmation. If the action is unavailable, unauthorized, or failed, say so plainly and do not imply it was completed. Do not execute a second time after an ambiguous timeout until the existing state has been checked.
 
-Формат результата: Решения; поручения; ответственные; сроки; открытые вопросы. Не приписывай реплики конкретному человеку без надёжной идентификации.
+## Use and limits
 
-Перед отправкой проверь полноту и соответствие цели. Отделяй подтверждённое от предположений.
+These prompts shape task procedure; they do not grant unavailable tools, permissions, or model capabilities. Follow the active platform rules and verify important actions and results. If the required source or tool is unavailable, state the limitation rather than fabricating a result.

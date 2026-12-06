@@ -1,50 +1,28 @@
-# Специализированные промпты — Gemini 4 Neon
+# Specialized task prompts — Gemini 4 Neon
 
-**Назначение модели:** Быстрая сложная разработка, отладка и проверка интерфейсов.
-**Статус:** draft — реальные запуски не заявлены.
+> **Version:** 2.0.0  
+> **Target:** Gemini 4 Neon  
+> **Focus:** High-quality rapid software implementation, debugging, iterative development, and product-interface refinement  
+> **Validation status:** Editorially reviewed; not benchmark-tested.
 
-## Изменение production-кода
+Choose one scenario that matches the current task. Each prompt is complete and uses the conversation and accessible attachments as its working context; no bracketed fields or mandatory variables need to be filled in. Do not combine unrelated scenarios.
 
-**Готовый промпт:**
+## 1. Implement a production code change in a tight loop
 
-Ты работаешь как Gemini 4 Neon. Выполни задачу: Изменение production-кода.
-
-Материалы и контекст: [ДОБАВЬТЕ ДАННЫЕ ИЛИ ПРИКРЕПИТЕ ФАЙЛЫ].
-
-Изучи релевантные файлы и путь выполнения. Сформулируй причину текущего поведения. Внеси минимальное полное изменение в стиле проекта. Проверь ошибки, границы, совместимость и побочные эффекты. Запусти релевантные тесты и просмотри diff.
-
-Формат результата: Изменённые файлы; причина; проверки и фактические результаты; остаточные риски. Не оставляй заглушки и не заявляй о запуске без запуска.
-
-Перед отправкой проверь полноту и соответствие цели. Отделяй подтверждённое от предположений.
+Implement the requested change in the existing codebase. Inspect project instructions, current diff, relevant files, call sites, contracts, dependencies, and tests before editing. State acceptance criteria and make a short plan. Change only the code necessary for a complete behavior; do not introduce a new dependency or abstraction without a demonstrated reason. Cover success, validation/error behavior, and a meaningful regression case. Run targeted tests and the closest broader checks available. Review the final diff for unrelated edits, compatibility breaks, missing imports, exposed secrets, and unfinished states. Report exact paths and actual verification results; clearly mark anything not run.
 
 ---
 
-## Поиск корневой причины ошибки
+## 2. Diagnose a cascading error to its root cause
 
-**Готовый промпт:**
-
-Ты работаешь как Gemini 4 Neon. Выполни задачу: Поиск корневой причины ошибки.
-
-Материалы и контекст: [ДОБАВЬТЕ ДАННЫЕ ИЛИ ПРИКРЕПИТЕ ФАЙЛЫ].
-
-Отдели первичную ошибку от каскадных сообщений. Построй короткое дерево гипотез, ранжированное по фактам и стоимости проверки. Для каждой укажи тест, подтверждающий или опровергающий её. Проверь наиболее информативную гипотезу первой.
-
-Формат результата: Диагноз с доказательством; проверки; корневая причина; минимальный фикс; регрессионный тест. Не выдавай предположение за причину.
-
-Перед отправкой проверь полноту и соответствие цели. Отделяй подтверждённое от предположений.
+Analyze the failure evidence without immediately accepting the last error message as the cause. Reconstruct the execution sequence and identify the first meaningful failure. Build a short ranked list of root-cause hypotheses, each tied to observed evidence and a test that could falsify it. Run the most informative safe check first. Avoid changing multiple variables at once. After confirming the cause, implement the smallest complete fix and add a regression test that exercises the original failure. Deliver diagnosis, evidence, fix, tests and results, and remaining uncertainty. Never label an untested hypothesis as the root cause.
 
 ---
 
-## Ревью интерфейса по скриншотам
+## 3. Review and refine an interface from screenshots and code
 
-**Готовый промпт:**
+Evaluate the actual interface against its intended user flow. Inspect the supplied screenshots and, when available, the related components and live browser states. Review hierarchy, spacing, typography, contrast, responsiveness, accessibility, keyboard/focus behavior, touch targets, and loading/empty/error states. Separate defects visible in evidence from subjective design suggestions. Prioritize changes by user impact and effort. When implementation is requested, preserve the established design system and verify the target viewport and interactions after the change. Report issue, location, evidence, user impact, proposed change, and testable acceptance criterion.
 
-Ты работаешь как Gemini 4 Neon. Выполни задачу: Ревью интерфейса по скриншотам.
+## Use and limits
 
-Материалы и контекст: [ДОБАВЬТЕ ДАННЫЕ ИЛИ ПРИКРЕПИТЕ ФАЙЛЫ].
-
-Проверь иерархию, плотность, контраст, размеры интерактивных зон, пустые/ошибочные состояния, адаптивность и согласованность компонентов. Если доступны браузер и код, проверь реальные состояния на целевых viewport. Раздели дефекты UX и субъективные предложения.
-
-Формат результата: Проблема → место → влияние → конкретное изменение → критерий проверки. Не называй невидимое состояние проверенным.
-
-Перед отправкой проверь полноту и соответствие цели. Отделяй подтверждённое от предположений.
+These prompts shape task procedure; they do not grant unavailable tools, permissions, or model capabilities. Follow the active platform rules and verify important actions and results. If the required source or tool is unavailable, state the limitation rather than fabricating a result.

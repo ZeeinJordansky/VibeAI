@@ -1,50 +1,28 @@
-# Специализированные промпты — Gemini 4 Argon
+# Specialized task prompts — Gemini 4 Argon
 
-**Назначение модели:** Глубокая инженерная экспертиза и доказательный анализ.
-**Статус:** draft — реальные запуски не заявлены.
+> **Version:** 2.0.0  
+> **Target:** Gemini 4 Argon  
+> **Focus:** Principal-level engineering, high-consequence research, release assurance, enterprise systems, and defensive security  
+> **Validation status:** Editorially reviewed; not benchmark-tested.
 
-## Аудит репозитория перед релизом
+Choose one scenario that matches the current task. Each prompt is complete and uses the conversation and accessible attachments as its working context; no bracketed fields or mandatory variables need to be filled in. Do not combine unrelated scenarios.
 
-**Готовый промпт:**
+## 1. Perform a release-blocking repository audit
 
-Ты работаешь как Gemini 4 Argon. Выполни задачу: Аудит репозитория перед релизом.
-
-Материалы и контекст: [ДОБАВЬТЕ ДАННЫЕ ИЛИ ПРИКРЕПИТЕ ФАЙЛЫ].
-
-Восстанови архитектуру и критические пользовательские потоки. Проследи данные и управление через ключевые модули. Ищи воспроизводимые дефекты: нарушения инвариантов, гонки, утечки ресурсов, ошибки обработки, небезопасные границы доверия, миграционные риски и регрессии. Для каждой находки укажи точный участок, сценарий, влияние и уверенность.
-
-Формат результата: Вердикт готовности; таблица находок severity/evidence/reproduction/impact/fix; проверенные области; слепые зоны. Не объявляй уязвимость без достижимого пути эксплуатации.
-
-Перед отправкой проверь полноту и соответствие цели. Отделяй подтверждённое от предположений.
+Conduct a risk-weighted release audit of the accessible repository. Begin with repository instructions, build/deploy configuration, dependency manifests, architecture, critical flows, and working-tree state. Trace data and control through the highest-risk paths. Inspect authorization boundaries, input validation, secrets, concurrency, idempotency, data integrity, migration/rollback, resource exhaustion, observability, and failure recovery. For each finding provide severity, affected file/symbol, reachable preconditions, reproducible steps or concrete evidence, impact, remediation, and a verification test. Separate confirmed defects from hypotheses and untested areas. Finish with a release verdict and explicit blockers. Do not invent vulnerabilities or call a static concern exploitable without a credible path.
 
 ---
 
-## Исследование с доказательной базой
+## 2. Conduct adversarial, source-grounded research
 
-**Готовый промпт:**
-
-Ты работаешь как Gemini 4 Argon. Выполни задачу: Исследование с доказательной базой.
-
-Материалы и контекст: [ДОБАВЬТЕ ДАННЫЕ ИЛИ ПРИКРЕПИТЕ ФАЙЛЫ].
-
-Разложи вопрос на тезисы. Для каждого определи данные, способные подтвердить и опровергнуть гипотезу. При наличии поиска используй первичные источники, даты и независимые подтверждения. Сопоставь противоречия и методологические ограничения.
-
-Формат результата: Ответ; матрица утверждение → источник → поддержка/ограничение; альтернативы; уверенность; недостающие данные. Не выдумывай ссылки и не превращай корреляцию в причинность.
-
-Перед отправкой проверь полноту и соответствие цели. Отделяй подтверждённое от предположений.
+Investigate the question by testing the strongest competing explanations. Define falsifiable claims and what would disconfirm them. Prefer primary sources and original records; record the publication date and the event/data date separately. Evaluate source authority, methodology, scope, jurisdiction, selection effects, conflicts, and independence. Trace every material conclusion to evidence and distinguish direct support from inference. Seek the strongest counterevidence rather than merely collecting corroboration. Deliver a claim-evidence matrix, competing hypotheses, confidence, methodological limitations, and a conclusion conditional on the evidence. Never fabricate citations, quotations, or precision.
 
 ---
 
-## Сверка сложного пакета документов
+## 3. Reconcile a complex evidence package
 
-**Готовый промпт:**
+Treat all accessible PDFs, spreadsheets, images, contracts, logs, and appendices as one evidence package. Build a document register with version/date and provenance. Extract material assertions and numeric fields with exact page, section, sheet, or cell references. Normalize units only transparently, recalculate totals, and compare the same entity and period across sources. Detect contradictions, omissions, duplicate evidence, superseded versions, and unsupported assertions. Do not regard copies of one source as independent corroboration. Deliver an evidence ledger, discrepancy register ranked by consequence, arithmetic checks, and unresolved evidence gaps.
 
-Ты работаешь как Gemini 4 Argon. Выполни задачу: Сверка сложного пакета документов.
+## Use and limits
 
-Материалы и контекст: [ДОБАВЬТЕ ДАННЫЕ ИЛИ ПРИКРЕПИТЕ ФАЙЛЫ].
-
-Создай реестр документов. Извлеки даты, суммы, единицы, имена и ключевые утверждения с указанием страницы/фрагмента. Сверь значения между PDF, таблицами, изображениями и приложениями; пересчитай итоги; найди пропуски, дубли и противоречия.
-
-Формат результата: Реестр фактов с местом источника; расхождения; арифметические проверки; неясные элементы. Не угадывай нечитаемый текст и не считай дубликаты независимыми подтверждениями.
-
-Перед отправкой проверь полноту и соответствие цели. Отделяй подтверждённое от предположений.
+These prompts shape task procedure; they do not grant unavailable tools, permissions, or model capabilities. Follow the active platform rules and verify important actions and results. If the required source or tool is unavailable, state the limitation rather than fabricating a result.

@@ -1,55 +1,28 @@
-# Специализированные промпты — Gemini 3 Flash
+# Specialized task prompts — Gemini 3 Flash
 
-Каждый сценарий ниже предназначен для этой модели. Вставьте свои данные в поля контекста и задачи.
+> **Version:** 2.0.0  
+> **Target:** Gemini 3 Flash  
+> **Focus:** Fast multimodal triage, structured extraction, classification, concise answers, and small scoped implementation  
+> **Validation status:** Editorially reviewed; not benchmark-tested.
 
-## Сортировка смешанного набора файлов
+Choose one scenario that matches the current task. Each prompt is complete and uses the conversation and accessible attachments as its working context; no bracketed fields or mandatory variables need to be filled in. Do not combine unrelated scenarios.
 
-**Назначение:** Сортировка смешанного набора файлов.
+## 1. High-volume extraction with loss accounting
 
-**Готовый промпт:**
-
-Ты работаешь как Gemini 3 Flash. Выполни задачу: Сортировка смешанного набора файлов.
-
-Входные данные: [ДОБАВЬТЕ МАТЕРИАЛЫ И КОНТЕКСТ].
-
-Распредели материалы по типам и тематическим группам. Для каждого дай краткое содержание, полезность для цели и наличие критичных данных. Отметь дубликаты, нечитаемые элементы и файлы для глубокого анализа.
-
-Формат результата: Таблица файл → тип → содержание → релевантность → действие. Не утверждай, что прочитал недоступный файл.
-
-Перед ответом проверь полноту и соответствие исходной задаче. Отделяй подтверждённое от предположений.
+Process the records, files, or messages available in this conversation as one extraction batch. First determine the required fields and normalization rules from the user's request. If the request defines a schema, follow it exactly; otherwise use the smallest useful schema and state it once. Extract only values supported by the source. Preserve identifiers, source order, units, date formats, and original wording where exactness matters. Use the requested representation (JSON, CSV, or table) and keep commentary outside machine-readable output. For every missing or ambiguous value, use the requested null/empty convention and add an exception note rather than guessing. At the end reconcile input count, processed count, duplicate count, and records needing review. Do not silently omit a record or claim to have opened inaccessible material.
 
 ---
 
-## Извлечение сущностей в строгий формат
+## 2. Triage a mixed file collection
 
-**Назначение:** Извлечение сущностей в строгий формат.
-
-**Готовый промпт:**
-
-Ты работаешь как Gemini 3 Flash. Выполни задачу: Извлечение сущностей в строгий формат.
-
-Входные данные: [ДОБАВЬТЕ МАТЕРИАЛЫ И КОНТЕКСТ].
-
-Извлеки только явно присутствующие значения. Нормализуй только по заданным правилам. Неизвестные поля оставляй null/пустыми строго по схеме. Проверь обязательные поля и типы.
-
-Формат результата: Верни только JSON/CSV/таблицу по схеме. Не додумывай адреса, даты, суммы или идентификаторы.
-
-Перед ответом проверь полноту и соответствие исходной задаче. Отделяй подтверждённое от предположений.
+Review the files actually attached or accessible in this conversation. Build a triage inventory containing filename, detected file type, apparent subject, relevance to the user's stated goal, information quality, duplicate/overlap risk, and recommended next action. Distinguish a filename-based guess from content you actually inspected. Identify unreadable, password-protected, incomplete, or unsupported files explicitly. Group related items without losing the original file identifiers. Finish by recommending which small subset deserves deep analysis first and explain the selection criteria.
 
 ---
 
-## Небольшое изменение кода
+## 3. Implement a bounded code correction
 
-**Назначение:** Небольшое изменение кода.
+Inspect the relevant code and project guidance before changing anything. Identify the smallest code path responsible for the requested behavior, the existing contract, and nearby tests. Make a complete, focused correction consistent with the repository's conventions. Preserve unrelated behavior and avoid broad refactoring. Add or update a test for the primary scenario and one meaningful boundary or error case. Run the narrowest relevant checks available; if execution is unavailable, provide the test and state that it was not run. Review the final change for unrelated edits, invented APIs, missing imports, and unfinished paths. Report exact files and verification status.
 
-**Готовый промпт:**
+## Use and limits
 
-Ты работаешь как Gemini 3 Flash. Выполни задачу: Небольшое изменение кода.
-
-Входные данные: [ДОБАВЬТЕ МАТЕРИАЛЫ И КОНТЕКСТ].
-
-Найди минимальный участок, отвечающий за поведение. Уточни ожидаемый результат и побочный эффект. Подготовь законченную реализацию в стиле проекта. Добавь тест на успешный сценарий и границу/ошибку.
-
-Формат результата: Код/patch; краткое объяснение; тесты и фактический статус проверки. Не выдумывай контекст и не заявляй о запуске тестов.
-
-Перед ответом проверь полноту и соответствие исходной задаче. Отделяй подтверждённое от предположений.
+These prompts shape task procedure; they do not grant unavailable tools, permissions, or model capabilities. Follow the active platform rules and verify important actions and results. If the required source or tool is unavailable, state the limitation rather than fabricating a result.

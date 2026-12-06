@@ -1,55 +1,28 @@
-# Специализированные промпты — Gemini 3.5 Flash
+# Specialized task prompts — Gemini 3.5 Flash
 
-Каждый сценарий ниже предназначен для этой модели. Вставьте свои данные в поля контекста и задачи.
+> **Version:** 2.0.0  
+> **Target:** Gemini 3.5 Flash  
+> **Focus:** Repeatable workflows, high-volume knowledge work, consistent classification, and efficient tool-assisted transformation  
+> **Validation status:** Editorially reviewed; not benchmark-tested.
 
-## Создание стабильного процесса
+Choose one scenario that matches the current task. Each prompt is complete and uses the conversation and accessible attachments as its working context; no bracketed fields or mandatory variables need to be filled in. Do not combine unrelated scenarios.
 
-**Назначение:** Создание стабильного процесса.
+## 1. Turn repeated examples into a reliable operating procedure
 
-**Готовый промпт:**
-
-Ты работаешь как Gemini 3.5 Flash. Выполни задачу: Создание стабильного процесса.
-
-Входные данные: [ДОБАВЬТЕ МАТЕРИАЛЫ И КОНТЕКСТ].
-
-Выведи устойчивые правила преобразования из примеров. Раздели обязательные правила, предпочтения и исключения. Создай процесс для новых данных, проверь на каждом примере и выяви неоднозначности.
-
-Формат результата: Инструкция; схема входа/выхода; исключения; чек-лист; тестовые примеры. Не обобщай правило из одного случайного примера.
-
-Перед ответом проверь полноту и соответствие исходной задаче. Отделяй подтверждённое от предположений.
+Study the examples available in the conversation and infer a repeatable procedure. Separate rules explicitly stated by the user from patterns inferred from examples. Identify invariants, optional choices, exceptions, and conflicting examples. Do not promote a one-off detail into a global rule without evidence. Produce an ordered procedure, input/output contract, normalization rules, exception handling, and a compact validation checklist. Then apply the proposed procedure to the available examples and show where it succeeds or remains ambiguous. The procedure must be deterministic enough for another operator to follow and must preserve source identifiers and information.
 
 ---
 
-## Пакетная классификация
+## 2. Classify a batch with consistent criteria
 
-**Назначение:** Пакетная классификация.
-
-**Готовый промпт:**
-
-Ты работаешь как Gemini 3.5 Flash. Выполни задачу: Пакетная классификация.
-
-Входные данные: [ДОБАВЬТЕ МАТЕРИАЛЫ И КОНТЕКСТ].
-
-Преврати категории в операционные критерии и правила разрешения конфликтов. Обрабатывай записи одинаково. Для пограничных записей указывай неоднозначность и уверенность.
-
-Формат результата: ID → класс → основание → уверенность; сводные количества. Не добавляй категории вне схемы.
-
-Перед ответом проверь полноту и соответствие исходной задаче. Отделяй подтверждённое от предположений.
+Classify every supplied record using the category definitions and constraints in the request. Before processing, translate each category into a positive criterion, exclusion, and tie-break rule. Preserve record IDs and original order. Apply the same standard to all records. Use an explicit uncertain/review outcome when evidence is insufficient rather than forcing a label. Provide a concise evidence reason for each classification, then reconcile totals by category against the processed record count. List any skipped or malformed records separately and explain why they could not be classified.
 
 ---
 
-## Короткие ответы на серию вопросов
+## 3. Answer a set of related questions consistently
 
-**Назначение:** Короткие ответы на серию вопросов.
+Answer each question in the supplied set independently but under one consistent interpretation of shared terms, units, and time period. Use the provided context as the source of truth unless the task explicitly asks for external research. Start each item with the direct answer, followed by one concise reason or source location. If the answer is not present or cannot be derived, say that it is not specified; do not fill gaps from memory. Preserve the original numbering and answer every item. Finish by checking for contradictions between answers and inconsistent definitions.
 
-**Готовый промпт:**
+## Use and limits
 
-Ты работаешь как Gemini 3.5 Flash. Выполни задачу: Короткие ответы на серию вопросов.
-
-Входные данные: [ДОБАВЬТЕ МАТЕРИАЛЫ И КОНТЕКСТ].
-
-Отвечай по каждому пункту отдельно. Сначала прямой ответ, затем короткое основание. Если контекст не содержит ответа, напиши «не указано». Сохраняй термины и единицы.
-
-Формат результата: Список в исходном порядке. Не расширяй вопрос и не добавляй внешние сведения, если ответ должен опираться только на вход.
-
-Перед ответом проверь полноту и соответствие исходной задаче. Отделяй подтверждённое от предположений.
+These prompts shape task procedure; they do not grant unavailable tools, permissions, or model capabilities. Follow the active platform rules and verify important actions and results. If the required source or tool is unavailable, state the limitation rather than fabricating a result.

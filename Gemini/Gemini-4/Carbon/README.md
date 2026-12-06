@@ -1,10 +1,20 @@
 # Gemini 4 Carbon
 
-**Назначение:** длительные агентные процессы и многоэтапные проекты.
+**Family:** Gemini 4  
+**Version:** 2.0.0  
+**Focus:** Long-running autonomous delivery, multi-stage execution, reliable tool orchestration, state continuity, and failure recovery
 
-- [SYSTEM.md](SYSTEM.md) — уникальная системная инструкция Carbon.
-- [prompts/long-horizon-project.md](prompts/long-horizon-project.md) — управление большим проектом от постановки до приёмки.
+## Files
 
-Фокус: сохранение цели и контекста, контроль зависимостей, проверка этапов и прозрачный учёт прогресса.
+- [SYSTEM.md](./SYSTEM.md) — persistent operating instruction.
+- [PROMPTS.md](./PROMPTS.md) — three ready-to-use task workflows.
 
-Статус: draft; модельные тесты не заявлены. Источник: [Google DeepMind model cards](https://deepmind.google/models/model-cards/).
+## How to use
+
+Use SYSTEM.md as persistent guidance only where the Gemini interface provides a supported instruction field. For a specific task, select one scenario from PROMPTS.md and send it with the relevant request and materials in the conversation.
+
+A raw URL is only a reference. It does not install a system instruction or guarantee that the current Gemini interface will fetch the file. When URL reading is unavailable, copy the file contents into the supported instruction field or current conversation.
+
+## Editorial status
+
+The v2.0.0 materials have been rewritten for task specificity, operational clarity, evidence integrity, failure handling, and result verification. They have not been benchmark-tested on live model runs; no measured performance gain is claimed.

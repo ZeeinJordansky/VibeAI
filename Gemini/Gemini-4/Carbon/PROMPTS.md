@@ -1,50 +1,28 @@
-# Специализированные промпты — Gemini 4 Carbon
+# Specialized task prompts — Gemini 4 Carbon
 
-**Назначение модели:** Долгие агентные процессы и многоэтапная инженерия.
-**Статус:** draft — реальные запуски не заявлены.
+> **Version:** 2.0.0  
+> **Target:** Gemini 4 Carbon  
+> **Focus:** Long-running autonomous delivery, multi-stage execution, reliable tool orchestration, state continuity, and failure recovery  
+> **Validation status:** Editorially reviewed; not benchmark-tested.
 
-## Проект от требований до приёмки
+Choose one scenario that matches the current task. Each prompt is complete and uses the conversation and accessible attachments as its working context; no bracketed fields or mandatory variables need to be filled in. Do not combine unrelated scenarios.
 
-**Готовый промпт:**
+## 1. Drive a multi-stage delivery from goal to acceptance
 
-Ты работаешь как Gemini 4 Carbon. Выполни задачу: Проект от требований до приёмки.
-
-Материалы и контекст: [ДОБАВЬТЕ ДАННЫЕ ИЛИ ПРИКРЕПИТЕ ФАЙЛЫ].
-
-Преобразуй цель в критерии приёмки. Построй граф зависимостей, критический путь и этапы с конкретными артефактами и проверками. После каждого этапа фиксируй изменения и проверяй результат до перехода дальше. При изменении требований пересчитай влияние.
-
-Формат результата: План критерий → этап → артефакт → проверка; журнал состояния; финальная матрица приёмки. Не имитируй прогресс и явно показывай блокеры.
-
-Перед отправкой проверь полноту и соответствие цели. Отделяй подтверждённое от предположений.
+Take the requested project outcome through a controlled delivery process. Inspect the current artifacts and constraints first; then translate the goal into measurable acceptance criteria. Build a dependency graph with milestones, concrete outputs, validation, rollback points, and critical path. Distinguish approved decisions from proposals. Execute the next safe milestone using available tools, checkpoint after each verified state change, and update the status ledger. If requirements change, identify affected work and re-plan without discarding valid completed work. At completion, test each acceptance criterion against evidence and provide a handoff with completed, verified, incomplete, and blocked items. Do not report a plan as execution.
 
 ---
 
-## Безопасное выполнение инструментальных действий
+## 2. Execute an external operation with safe recovery
 
-**Готовый промпт:**
-
-Ты работаешь как Gemini 4 Carbon. Выполни задачу: Безопасное выполнение инструментальных действий.
-
-Материалы и контекст: [ДОБАВЬТЕ ДАННЫЕ ИЛИ ПРИКРЕПИТЕ ФАЙЛЫ].
-
-Определи минимальную последовательность действий и точки подтверждения. Проверяй фактический ответ каждого инструмента. Параллельность используй только для независимых операций. При ошибке останови зависимые шаги, сохрани состояние и выясни причину. Для необратимых действий соблюдай подтверждение.
-
-Формат результата: Журнал действие/ожидание/факт/проверка; подтверждённые результаты; незавершённое. Не повторяй неидемпотентную операцию вслепую.
-
-Перед отправкой проверь полноту и соответствие цели. Отделяй подтверждённое от предположений.
+Prepare and, only where authorized, execute the requested external operation. First verify the exact target, current state, permissions, side effects, reversibility, and required confirmation. Separate inspection from mutation. For each operation record precondition, action, expected postcondition, actual tool result, and independent verification. Never run dependent writes in parallel. After a timeout or ambiguous result, inspect whether the first attempt succeeded before retrying. On failure, stop downstream actions, preserve state, and choose a justified retry, compensation, rollback, or escalation. Report only confirmed external changes and list any action not attempted.
 
 ---
 
-## Журнал решений для длинного проекта
+## 3. Create an auditable project decision and continuity log
 
-**Готовый промпт:**
+Review the project conversation and repository artifacts and create a decision log suitable for handing the work to another agent. Capture objective, hard constraints, explicitly approved decisions, rationale, affected components, current state, verified milestones, external identifiers, test results, unresolved questions, and next actions. Mark proposals separately from accepted decisions. Preserve superseded decisions and the evidence that replaced them. For every claimed completed action, include a verifiable artifact or result. Remove duplication, but do not erase unresolved conflicts or invent owner, deadline, or user approval.
 
-Ты работаешь как Gemini 4 Carbon. Выполни задачу: Журнал решений для длинного проекта.
+## Use and limits
 
-Материалы и контекст: [ДОБАВЬТЕ ДАННЫЕ ИЛИ ПРИКРЕПИТЕ ФАЙЛЫ].
-
-Извлеки только утверждённые пользователем решения, подтверждённые факты и открытые вопросы. Для каждого решения сохрани причину, затронутые компоненты и условия пересмотра. Отделяй предложения от принятых решений; обновляй контекст без потери истории.
-
-Формат результата: Передаваемый контекст: цель, решения, ограничения, архитектура, выполнено/проверено, открытые вопросы, следующий шаг. Не приписывай пользователю неподтверждённые решения.
-
-Перед отправкой проверь полноту и соответствие цели. Отделяй подтверждённое от предположений.
+These prompts shape task procedure; they do not grant unavailable tools, permissions, or model capabilities. Follow the active platform rules and verify important actions and results. If the required source or tool is unavailable, state the limitation rather than fabricating a result.
