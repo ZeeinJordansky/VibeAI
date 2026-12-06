@@ -11,6 +11,14 @@
   <a href="Claude/START-HERE.md">Anthropic Claude</a> ·
   <a href="Grok/START-HERE.md">xAI Grok</a> ·
   <a href="Nemotron/START-HERE.md">NVIDIA Nemotron</a> ·
+  <a href="Kimi/START-HERE.md">Kimi</a> ·
+  <a href="Qwen/START-HERE.md">Qwen</a> ·
+  <a href="DeepSeek/START-HERE.md">DeepSeek</a> ·
+  <a href="Mistral/START-HERE.md">Mistral</a> ·
+  <a href="GLM/START-HERE.md">GLM</a> ·
+  <a href="GitHubCopilot/START-HERE.md">GitHub Copilot</a> ·
+  <a href="Llama/START-HERE.md">Meta Llama</a> ·
+  <a href="Gemma/START-HERE.md">Google Gemma</a> ·
   <a href="Readme-Russian.md">Русский README</a> ·
   <a href="QUALITY.md">Quality standard</a> ·
   <a href="https://github.com/ZeeinJordansky/VibeAI/issues">Issues</a> ·
@@ -77,3 +85,19 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) and the project quality standard before 
 ## License
 
 VibeAI is distributed under the [MIT License](LICENSE), unless a subdirectory states otherwise.
+
+
+## Additional collections
+
+- [Kimi](Kimi/START-HERE.md)
+- [Qwen](Qwen/START-HERE.md)
+- [DeepSeek](DeepSeek/START-HERE.md)
+- [Mistral](Mistral/START-HERE.md)
+- [GLM](GLM/START-HERE.md)
+- [GitHub Copilot](GitHubCopilot/START-HERE.md)
+- [Meta Llama](Llama/START-HERE.md)
+- [Google Gemma](Gemma/START-HERE.md)
+
+## Documentation maintenance
+
+The model catalog is maintained through a central [model registry](docs/MODEL-REGISTRY.json), a [maintenance policy](docs/MAINTENANCE.md), a [model instruction standard](docs/INSTRUCTION-STANDARD.md), and a weekly GitHub Actions validator. Run `python scripts/validate_catalog.py` locally before catalog changes.

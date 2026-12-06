@@ -12,6 +12,14 @@
   <a href="Claude/START-HERE.md">Claude</a> ·
   <a href="Grok/START-HERE.md">Grok</a> ·
   <a href="Nemotron/START-HERE.md">Nemotron</a> ·
+  <a href="Kimi/START-HERE.md">Kimi</a> ·
+  <a href="Qwen/START-HERE.md">Qwen</a> ·
+  <a href="DeepSeek/START-HERE.md">DeepSeek</a> ·
+  <a href="Mistral/START-HERE.md">Mistral</a> ·
+  <a href="GLM/START-HERE.md">GLM</a> ·
+  <a href="GitHubCopilot/START-HERE.md">GitHub Copilot</a> ·
+  <a href="Llama/START-HERE.md">Llama</a> ·
+  <a href="Gemma/START-HERE.md">Gemma</a> ·
   <a href="QUALITY.md">Стандарт качества</a> ·
   <a href="https://github.com/ZeeinJordansky/VibeAI/issues">Обсуждения и ошибки</a>
 </p>
@@ -82,3 +90,19 @@ VibeAI — сопровождаемая библиотека версионир�
 ## Лицензия
 
 Проект распространяется под лицензией [MIT](LICENSE), если в отдельном каталоге не указано иное.
+
+
+## Дополнительные коллекции
+
+- [Kimi](Kimi/START-HERE.md)
+- [Qwen](Qwen/START-HERE.md)
+- [DeepSeek](DeepSeek/START-HERE.md)
+- [Mistral](Mistral/START-HERE.md)
+- [GLM](GLM/START-HERE.md)
+- [GitHub Copilot](GitHubCopilot/START-HERE.md)
+- [Meta Llama](Llama/START-HERE.md)
+- [Google Gemma](Gemma/START-HERE.md)
+
+## Сопровождение документации
+
+За актуальностью моделей следят [центральный реестр](docs/MODEL-REGISTRY.json), [политика сопровождения](docs/MAINTENANCE.md), [стандарт инструкций](docs/INSTRUCTION-STANDARD.md) и еженедельная проверка GitHub Actions. Перед изменениями каталога запускайте `python scripts/validate_catalog.py`.

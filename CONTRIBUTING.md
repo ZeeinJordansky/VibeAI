@@ -45,3 +45,13 @@ Include the target platform/model, problem being solved, expected behavior, offi
 ## Review
 
 Changes are evaluated against target fit, clarity, execution quality, factual reliability, tool integrity, failure handling, safety, and maintainability. Follow the repository-wide [quality standard](QUALITY.md) and the platform notes.
+
+
+## Documentation lifecycle requirements
+
+- Keep docs/MODEL-REGISTRY.json in sync with every exact model/product target, including status, source URLs and last_verified date.
+- Read docs/MAINTENANCE.md and docs/INSTRUCTION-STANDARD.md before adding or revising model instructions.
+- Update the platform MAINTENANCE.md and CHANGELOG.md together with README, START-HERE, MODELS, family docs and target-level files as relevant.
+- Keep the 30-day source review target; do not allow records to pass the automated 45-day freshness threshold.
+- Do not create instruction directories for announced-but-unreleased models. Preserve deprecated and retired targets with dated migration notes.
+- Run `python scripts/validate_catalog.py` and report exact results. Editorial review, structural validation and empirical model testing are distinct states.

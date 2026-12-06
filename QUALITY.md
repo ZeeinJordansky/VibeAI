@@ -1,6 +1,6 @@
 # VibeAI Instruction Quality Standard
 
-**Version:** 2.1.0  
+**Version:** 2.2.0  
 **Applies to:** all platforms, persistent instructions, task prompts, and model catalogs.
 
 ## Product principle
@@ -96,3 +96,14 @@ Compare baseline and VibeAI using identical task inputs, context, model snapshot
 ## Release gate
 
 A release must have consistent model metadata, working relative links, raw instruction links, no required placeholders, no unsupported performance claims, an updated changelog, and a verified repository tree. A documentation-only review is not a runtime benchmark.
+
+
+## Documentation lifecycle and maintenance
+
+Every model entry is tracked in [docs/MODEL-REGISTRY.json](docs/MODEL-REGISTRY.json). Review official provider sources every 30 days and after material announcements. CI reports records stale after 45 days, checks required files, validates local Markdown links and ensures each exact target is registered. See [docs/MAINTENANCE.md](docs/MAINTENANCE.md) and [docs/INSTRUCTION-STANDARD.md](docs/INSTRUCTION-STANDARD.md).
+
+A catalog is not complete unless model identity, status, last-reviewed date and official source links are recorded. Distinguish released, preview, restricted, announced, deprecation-scheduled, deprecated and retired states. Preserve history and migration guidance for retired targets. Product modes and API aliases must not be presented as separate underlying models without evidence.
+
+## Structural validation
+
+Run `python scripts/validate_catalog.py` before publishing. The same validator runs weekly and on catalog-changing pushes and pull requests. Structural validation is not empirical model testing; never label a prompt Tested unless the exact model/runtime has been run against a reproducible task set.
