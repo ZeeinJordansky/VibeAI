@@ -60,6 +60,17 @@ VibeAI — сопровождаемая библиотека версионир�
 - [Семейство Nemotron 3](Nemotron/Nemotron-3/README.md)
 - [Семейство Nemotron 3.5](Nemotron/Nemotron-3.5/README.md)
 
+### Дополнительные платформы
+
+- [Kimi](Kimi/START-HERE.md)
+- [Qwen](Qwen/START-HERE.md)
+- [DeepSeek](DeepSeek/START-HERE.md)
+- [Mistral](Mistral/START-HERE.md)
+- [GLM](GLM/START-HERE.md)
+- [GitHub Copilot](GitHubCopilot/START-HERE.md)
+- [Meta Llama](Llama/START-HERE.md)
+- [Google Gemma](Gemma/START-HERE.md)
+
 ## Как использовать
 
 1. Выберите платформу и конкретную модель или режим продукта.
@@ -91,17 +102,6 @@ VibeAI — сопровождаемая библиотека версионир�
 
 Проект распространяется под лицензией [MIT](LICENSE), если в отдельном каталоге не указано иное.
 
-
-## Дополнительные коллекции
-
-- [Kimi](Kimi/START-HERE.md)
-- [Qwen](Qwen/START-HERE.md)
-- [DeepSeek](DeepSeek/START-HERE.md)
-- [Mistral](Mistral/START-HERE.md)
-- [GLM](GLM/START-HERE.md)
-- [GitHub Copilot](GitHubCopilot/START-HERE.md)
-- [Meta Llama](Llama/START-HERE.md)
-- [Google Gemma](Gemma/START-HERE.md)
 
 ## Сопровождение документации
 

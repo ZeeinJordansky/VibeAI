@@ -59,6 +59,17 @@ VibeAI is a curated, versioned library of persistent AI operating instructions a
 ### Русский язык
 - [Read the Russian README](Readme-Russian.md)
 
+### Additional platforms
+
+- [Kimi](Kimi/START-HERE.md)
+- [Qwen](Qwen/START-HERE.md)
+- [DeepSeek](DeepSeek/START-HERE.md)
+- [Mistral](Mistral/START-HERE.md)
+- [GLM](GLM/START-HERE.md)
+- [GitHub Copilot](GitHubCopilot/START-HERE.md)
+- [Meta Llama](Llama/START-HERE.md)
+- [Google Gemma](Gemma/START-HERE.md)
+
 ## How to use
 
 1. Select the platform and exact model or product experience.
@@ -86,17 +97,6 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) and the project quality standard before 
 
 VibeAI is distributed under the [MIT License](LICENSE), unless a subdirectory states otherwise.
 
-
-## Additional collections
-
-- [Kimi](Kimi/START-HERE.md)
-- [Qwen](Qwen/START-HERE.md)
-- [DeepSeek](DeepSeek/START-HERE.md)
-- [Mistral](Mistral/START-HERE.md)
-- [GLM](GLM/START-HERE.md)
-- [GitHub Copilot](GitHubCopilot/START-HERE.md)
-- [Meta Llama](Llama/START-HERE.md)
-- [Google Gemma](Gemma/START-HERE.md)
 
 ## Documentation maintenance
 
