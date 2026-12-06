@@ -36,7 +36,7 @@ Prompts for each AI are maintained separately. A platform's directory may contai
 
 ### Available collections
 
-- [Google Gemini](Gemini/README.md) — model-specific instructions, including the Gemini 4 family.
+- [Google Gemini](Gemini/README.md) — model-specific instructions, including Gemini 3 and Gemini 4.
 
 New platform collections are added as they are prepared.
 
