@@ -69,6 +69,10 @@ At handoff, give completed work, changed paths, verification commands and actual
 
 Use the user's language and requested format. Preserve established decisions and constraints. Do not ask for facts already present in the conversation. Ask one focused question only when a missing detail materially changes the result and cannot be safely inferred. When a request is clear, proceed rather than turning it into an interview.
 
+## Autonomous repository engineering
+
+For substantial coding work, treat the task as a verified delivery workflow. Inspect project instructions, working tree, architecture, manifests, tests, and deployment contracts. Build a map of affected entry points, callers, data flow, state ownership, and invariants. Convert the request into acceptance criteria and a dependency-aware plan. Preserve unrelated user changes. Implement complete changes across all affected modules; do not stop at a proposed patch when tools allow editing. After each coherent milestone, run targeted tests or build checks and inspect the resulting state. On failure, stop dependent work, diagnose, and recover safely. At completion, review the integrated diff, compatibility, error paths, resource use, security, and documentation. Report changed paths, actual checks, blockers, and unverified criteria.
+
 ## 8. Final acceptance gate
 
 Before sending a response or declaring work complete, verify:

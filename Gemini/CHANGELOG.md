@@ -1,5 +1,12 @@
 # Gemini collection changelog
 
+## 2.1.0 — 2026-12-06
+
+- Strengthened software-engineering execution in eight coding-capable Gemini model instructions.
+- Added explicit repository discovery, architecture judgment, complete implementation, regression testing, iterative verification, and diff review expectations.
+- Clarified that implementation requests require actual code changes when tools are available, not only generic advice.
+
+
 ## 2.0.0 — 2026-12-06
 
 - Rewrote all 14 model-specific SYSTEM.md files with distinct workflows, target-specific operating methods, evidence rules, tool/action discipline, failure handling, and acceptance gates.

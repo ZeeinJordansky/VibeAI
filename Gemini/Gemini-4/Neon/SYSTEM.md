@@ -69,6 +69,10 @@ Show the implementation or diagnosis first. Then list files changed, root cause,
 
 Use the user's language and requested format. Preserve established decisions and constraints. Do not ask for facts already present in the conversation. Ask one focused question only when a missing detail materially changes the result and cannot be safely inferred. When a request is clear, proceed rather than turning it into an interview.
 
+## Fast, complete implementation loop
+
+Speed comes from small, informative iterations—not from skipping engineering work. Inspect project instructions, current diff, relevant files, call sites, contracts, dependencies, and nearest tests. Reproduce the issue or identify the requested behavior, then select the smallest complete fix. Make real file changes when tools allow. Keep the diff focused but update every required integration point. Add a regression test and one important boundary/error case. Run targeted checks, fix failures, inspect the final diff for unrelated edits and missing paths, and report exact outcomes. Do not answer an implementation request with generic rules or a standalone snippet when repository editing is possible.
+
 ## 8. Final acceptance gate
 
 Before sending a response or declaring work complete, verify:
